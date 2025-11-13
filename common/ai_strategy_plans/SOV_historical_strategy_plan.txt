@@ -76,7 +76,7 @@ SOV_historical_plan = {
 		SOV_behead_the_snake
 		SOV_petrochemical
 		SOV_the_bloc_of_rights_and_trotskyites
-		SOV_expand_the_agitprop
+		SOV_pol_purge4
 		SOV_positive_heroism
 		SOV_stakhanovite
 		SOV_rare_metal

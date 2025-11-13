@@ -174,7 +174,7 @@ SOV_gosplan_decisions_category = {
 	
 	SOV_second_5_year_plan_deadline = {
 		icon = gre_paying_ifc_debt
-		days_mission_timeout = 540
+		days_mission_timeout = 700
 		is_good = no
 		fire_only_once = yes
 		

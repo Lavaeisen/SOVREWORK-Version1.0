@@ -300,7 +300,7 @@ set_variable = { SOV_command_economy_political_power_factor_var = 0.1 }
 
 # Stability
 set_variable = { SOV_command_economy_stability_factor_var = -0.15 }
-set_variable = { SOV_command_economy_stability_gain_factor_var = -0.002 }
+set_variable = { SOV_command_economy_stability_gain_factor_var = -0.001 }
 
 # Resources
 set_variable = { SOV_command_economy_local_resources_factor_var = 0.05 }
@@ -738,7 +738,7 @@ add_ideas = {
 	unlock_national_focus = SOV_third_five_year_plan # -> 1938
 	unlock_national_focus = SOV_the_bloc_of_rights_and_trotskyites #35 -> Early 1938
 	complete_national_focus = SOV_the_threat_from_the_land_of_the_rising_sun #35
-	complete_national_focus = SOV_expand_the_agitprop #35
+	complete_national_focus = SOV_pol_purge4 #35
 	complete_national_focus = SOV_national_specialists #35
 	complete_national_focus = SOV_eastern_development #35
 	complete_national_focus = SOV_expand_the_red_fleet #35

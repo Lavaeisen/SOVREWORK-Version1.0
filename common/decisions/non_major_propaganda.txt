@@ -586,7 +586,7 @@ MON_propaganda_campaigns = {
 				has_country_flag = MON_running_prop
 			}
 			SOV = {
-				has_completed_focus = SOV_expand_the_agitprop
+				has_completed_focus = SOV_pol_purge4
 			}
 		}
 
@@ -630,7 +630,7 @@ MON_propaganda_campaigns = {
 				has_country_flag = MON_running_prop
 			}
 			SOV = {
-				has_completed_focus = SOV_expand_the_agitprop
+				has_completed_focus = SOV_pol_purge4
 			}
 		}
 
@@ -676,7 +676,7 @@ MON_propaganda_campaigns = {
 			}
 			surrender_progress < 0.15
 			SOV = {
-				has_completed_focus = SOV_expand_the_agitprop
+				has_completed_focus = SOV_pol_purge4
 			}
 		}
 

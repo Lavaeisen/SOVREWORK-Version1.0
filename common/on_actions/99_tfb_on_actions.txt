@@ -1470,7 +1470,7 @@ on_actions = {
 		effect = {
 			SOV = {
 				# Progress Bar Counter
-				set_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 70 }
+				set_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 62 }
 				
 				# Marsh / Island that cant be upgraded
 				194 = { add_dynamic_modifier = { modifier = SOV_regional_development_stage_1 }}
