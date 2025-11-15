@@ -1,0 +1,8 @@
+SOV_purge1 = {
+	power_balance_weekly = 0.01
+}
+
+add_power_balance_modifier = {
+    id = SOV_purge_bop    # The ID of the balance of power
+    modifier = SOV_purge1 # The modifier to add
+}
