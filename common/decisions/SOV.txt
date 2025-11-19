@@ -6,8 +6,8 @@ SOV_fon_decisions = {
 
 		available = {
 			custom_trigger_tooltip = {
-				tooltip = SOV_propaganda_campaigns_taken_10_or_greater_tt
-				check_variable = { SOV_propaganda_campaigns_taken = 10 compare = greater_than_or_equals }
+				tooltip = SOV_propaganda_campaigns_taken_5_or_greater_tt
+				check_variable = { SOV_propaganda_campaigns_taken = 5 compare = greater_than_or_equals }
 			}
 			NOT = {has_country_flag = SOV_fon_flag1}
 		}
@@ -32,8 +32,8 @@ SOV_fon_decisions = {
 
 		available = {
 			custom_trigger_tooltip = { 
-				tooltip = SOV_propaganda_campaigns_taken_10_or_greater_tt
-				check_variable = { SOV_propaganda_campaigns_taken = 10 compare = greater_than_or_equals }
+				tooltip = SOV_propaganda_campaigns_taken_5_or_greater_tt
+				check_variable = { SOV_propaganda_campaigns_taken = 5 compare = greater_than_or_equals }
 			}
 			NOT = {has_country_flag = SOV_fon_flag1}
 		}
@@ -58,8 +58,8 @@ SOV_fon_decisions = {
 
 		available = {
 			custom_trigger_tooltip = {
-				tooltip = SOV_propaganda_campaigns_taken_20_or_greater_tt
-				check_variable = { SOV_propaganda_campaigns_taken = 20 compare = greater_than_or_equals }
+				tooltip = SOV_propaganda_campaigns_taken_15_or_greater_tt
+				check_variable = { SOV_propaganda_campaigns_taken = 15 compare = greater_than_or_equals }
 			}
 			has_country_flag = SOV_fon_flag1
 			NOT = {has_country_flag = SOV_fon_flag2}
@@ -96,8 +96,8 @@ SOV_fon_decisions = {
 
 		available = {
 			custom_trigger_tooltip = {
-				tooltip = SOV_propaganda_campaigns_taken_20_or_greater_tt
-				check_variable = { SOV_propaganda_campaigns_taken = 20 compare = greater_than_or_equals }
+				tooltip = SOV_propaganda_campaigns_taken_15_or_greater_tt
+				check_variable = { SOV_propaganda_campaigns_taken = 15 compare = greater_than_or_equals }
 			}
 			has_country_flag = SOV_fon_flag1
 			NOT = {has_country_flag = SOV_fon_flag2}
@@ -134,8 +134,8 @@ SOV_fon_decisions = {
 
 		available = {
 			custom_trigger_tooltip = {
-				tooltip = SOV_propaganda_campaigns_taken_25_or_greater_tt
-				check_variable = { SOV_propaganda_campaigns_taken = 25 compare = greater_than_or_equals }
+				tooltip = SOV_propaganda_campaigns_taken_20_or_greater_tt
+				check_variable = { SOV_propaganda_campaigns_taken = 20 compare = greater_than_or_equals }
 			}
 			has_country_flag = SOV_fon_flag2
 			NOT = {has_country_flag = SOV_fon_flag3}
@@ -186,8 +186,8 @@ SOV_fon_decisions = {
 
 		available = {
 			custom_trigger_tooltip = {
-				tooltip = SOV_propaganda_campaigns_taken_25_or_greater_tt
-				check_variable = { SOV_propaganda_campaigns_taken = 25 compare = greater_than_or_equals }
+				tooltip = SOV_propaganda_campaigns_taken_20_or_greater_tt
+				check_variable = { SOV_propaganda_campaigns_taken = 20 compare = greater_than_or_equals }
 			}
 			has_country_flag = SOV_fon_flag2
 			NOT = {has_country_flag = SOV_fon_flag3}
@@ -241,7 +241,7 @@ SOV_purge_bop_decisions = {
 		visible = {
 			always = yes
 		}
-		cost = 25
+		cost = 20
 		fire_only_once = no
 		days_remove = 90
 		
@@ -254,7 +254,7 @@ SOV_purge_bop_decisions = {
 			add_war_support = -0.025
 			add_power_balance_value = {
 				id = SOV_purge_bop
-				value = -0.1
+				value = -0.15
 			}
 		}
 	}
@@ -264,16 +264,18 @@ SOV_purge_bop_decisions = {
 		visible = {
 			always = yes
 		}
-		cost = 75
+		cost = 60
 		fire_only_once = no
 		days_remove = 90
 		ai_will_do = {
 			factor = 1
 		}
 		complete_effect = {
+			add_stability = 0.02
 			add_power_balance_value = {
+				
 				id = SOV_purge_bop
-				value = -0.1
+				value = -0.125
 			}
 		}
 	}
@@ -283,7 +285,7 @@ SOV_purge_bop_decisions = {
 		visible = {
 			always = yes
 		}
-		cost = 10
+		cost = 0
 		fire_only_once = no
 		days_remove = 120
 		ai_will_do = {
@@ -292,11 +294,11 @@ SOV_purge_bop_decisions = {
 		complete_effect = {
 			add_power_balance_value = {
 				id = SOV_purge_bop
-				value = -0.2
+				value = -0.25
 			}
 		}
 		modifier = {
-			civilian_factory_use = 6
+			civilian_factory_use = 12
 		}
 	}
 
@@ -393,15 +395,10 @@ SOV_gosplan_decisions_category = {
 		remove_effect = {
 			582 = {
 				add_extra_state_shared_building_slots = 1
-				add_building_construction = {
-					type = steel_refinery
-					level = 1
-					instant_build = yes
-				}
 			}
 			add_resource = {
 				type = steel
-				amount = 200
+				amount = 350
 				state = 582
 			}
 			custom_effect_tooltip = SOV_upgrade_cities_1_tt 
@@ -2552,125 +2549,6 @@ SOV_gosplan_decisions_category = {
 		}
 	}
 	
-	SOV_improve_port_infrastructure = {
-		icon = generic_merge_plant_ship
-
-		state_target = yes
-		on_map_mode = map_and_decisions_view
-		targets = {
-			213
-		}
-		
-		priority = 1
-		
-		visible = {
-			has_variable = gosplan_heavy_industry
-		}
-		
-		available = {
-			has_completed_focus = SOV_heavy_develop_northern_ports
-		}
-		
-		fire_only_once = yes
-
-		modifier = {
-			civilian_factory_use = 3
-		}
-
-		days_remove = 90
-
-		cost = 20
-		
-		remove_effect = {
-			213 = {
-				add_building_construction = {
-					type = infrastructure
-					level = 1
-					instant_build = yes
-				}
-				add_building_construction = {
-					type = naval_base
-					level = 2
-					instant_build = yes
-					province = 3134
-				}
-				add_building_construction = {
-					type = coastal_bunker 
-					level = 2
-					province = 3134
-					instant_build = yes
-				}
-				add_building_construction = {
-					type = bunker 
-					level = 1
-					province = 3134
-					instant_build = yes
-				}
-			}
-			214 = {
-				add_building_construction = {
-					type = infrastructure
-					level = 1
-					instant_build = yes
-				}
-				add_building_construction = {
-					type = naval_base
-					level = 2
-					instant_build = yes
-					province = 3338
-				}
-				add_building_construction = {
-					type = coastal_bunker 
-					level = 2
-					province = 3338
-					instant_build = yes
-				}
-				add_building_construction = {
-					type = bunker 
-					level = 1
-					province = 3338
-					instant_build = yes
-				}
-			}
-			custom_effect_tooltip = generic_skip_one_line_tt
-			custom_effect_tooltip = SOV_generic_modify_northwest_tt
-			custom_effect_tooltip = SOV_regional_development_20_tt
-			add_to_variable = { var_northwest_dev_map_counter = 20 }
-			add_to_variable = { SOV_gosplan_gui_dirty_var = 1 }
-			clamp_variable = {
-				var = var_northwest_dev_map_counter
-				max = 100
-			}
-			
-			custom_effect_tooltip = generic_skip_one_line_tt
-			custom_effect_tooltip = SOV_increase_5_year_plan_2_tt 
-			add_to_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 2 }
-			clamp_variable = {
-				var = var_SOV_second_5_year_plan_progress_bar_counter
-				max = 100
-			}
-			add_to_variable = { SOV_gosplan_gui_dirty_var = 1 }
-			
-			if = {
-				limit = {
-					check_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 99 compare = greater_than }
-					NOT = { has_country_flag = SOV_second_5_year_plan_completed }
-				}
-				country_event = { id = soviet.600 }
-				set_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 0 }
-				set_country_flag = SOV_second_5_year_plan_completed
-			}
-			else_if = {
-				limit = {
-					check_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 99 compare = greater_than }
-					has_country_flag = SOV_second_5_year_plan_completed
-				}
-				country_event = { id = soviet.699 }
-				set_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 0 }
-			}
-		}
-	}
-	
 	SOV_military_construction_focus = {
 		icon = generic_industry
 		priority = 1
@@ -3956,7 +3834,7 @@ SOV_gosplan_decisions_category = {
 		days_remove = 180
 
 		available = {
-			has_completed_focus = SOV_share10
+			has_completed_focus = SOV_share5
 		}
 	
 		visible = {
@@ -4153,10 +4031,6 @@ foreign_politics = {
 		}
 
 		available = {
-			OR = {
-				has_completed_focus = SOV_anti_fascist_diplomacy
-				NOT = { has_completed_focus = SOV_the_military_conspiracy }
-			}
 			NOT = {
 				has_global_flag = border_war_in_progress
 				has_global_flag = border_war_conclusive_winner
@@ -8470,6 +8344,7 @@ SOV_propaganda_campaigns = {
 	 	}
 
 	 	available = {
+			has_completed_focus = SOV_pol_purge9
 	 		SOV_propaganda_poster_slot_available = yes
 
 	 		has_war = no
@@ -8486,7 +8361,7 @@ SOV_propaganda_campaigns = {
 	 	cost = SOV_propaganda_peace_cost
 
 	 	modifier = {
-	 		stability_weekly = 0.002
+	 		stability_weekly = 0.001
 	 		opinion_gain_monthly_factor = 0.25
 	 		enemy_justify_war_goal_time = 0.50
 	 		industrial_capacity_factory = -0.1
@@ -8555,6 +8430,7 @@ SOV_propaganda_campaigns = {
 	 	}
 
 	 	available = {
+			has_completed_focus = SOV_pol_purge11
 	 		SOV_propaganda_poster_slot_available = yes
 
 	 		surrender_progress < 0.01
@@ -8570,8 +8446,8 @@ SOV_propaganda_campaigns = {
 	 	cost = SOV_propaganda_happy_life_cost
 
 	 	modifier = {
-	 		stability_weekly = 0.002
-			war_support_weekly = -0.002
+	 		stability_weekly = 0.001
+			war_support_weekly = -0.001
 	 		compliance_growth = 0.05
 	 		resistance_decay = 0.05
 			resistance_damage_to_garrison = 0.15
@@ -12259,69 +12135,6 @@ SOV_great_patriotic_war = {
 			army_speed_factor = -0.1
 			army_defence_factor = 0.05
 			org_loss_when_moving = -0.1
-		}
-	}
-
-	SOV_order_227 = {
-		priority = 101
-
-		icon = generic_army_support
-
-		ai_will_do = {
-			base = 1
-			modifier = {
-				surrender_progress > 0.25
-				factor = 10
-			}
-		}
-
-		available = {
-			any_enemy_country = {
-				SOV_is_major_not_original_sov = yes
-			}
-			has_completed_focus = SOV_lessons_of_war
-			surrender_progress > 0.25
-			not = {
-				has_idea = SOV_order_270_idea
-			}
-		}
-
-		ai_hint_pp_cost = 50
-		custom_cost_trigger = {
-			command_power > 49
-			has_political_power > 49
-		}
-		custom_cost_text = decision_cost_CP_50_pp_50
-
-		fire_only_once = yes
-		visible = {
-			has_war = yes
-			any_enemy_country = {
-				SOV_is_major_not_original_sov = yes
-			}
-			has_civil_war = no
-		}
-
-		days_remove = 720
-
-		modifier = {
-			army_core_defence_factor = 0.25
-			mobilization_speed = 0.15
-		}
-
-		complete_effect = {
-			hidden_effect = {
-				add_command_power = -50
-				add_political_power = -50
-			}
-			set_country_flag = SOV_order_227_flag
-			custom_effect_tooltip = SOV_order_227_decisions_tt
-			if = {
-				limit = {
-					NOT = { has_dlc = "No Step Back" }
-				}
-				custom_effect_tooltip = SOV_order_227_scorched_earth_decisions_tt
-			}
 		}
 	}
 

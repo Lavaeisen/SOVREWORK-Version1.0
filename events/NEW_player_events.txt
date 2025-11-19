@@ -241,3 +241,33 @@ news_event = {
 		name = startingevent.999.a
 	}
 }
+
+country_event = {
+	id = newPlayer.17
+	title = newPlayer.17.t
+	desc = newPlayer.17.d
+	picture = GFX_report_event_generic_sign_treaty1
+	
+	major = no
+
+	is_triggered_only = yes
+	
+	option = {
+		name = startingevent.999.a
+	}
+}
+
+country_event = {
+	id = newPlayer.18
+	title = newPlayer.18.t
+	desc = newPlayer.18.d
+	picture = GFX_report_event_generic_sign_treaty1
+	
+	major = no
+
+	is_triggered_only = yes
+	
+	option = {
+		name = startingevent.999.a
+	}
+}

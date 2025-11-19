@@ -68,3 +68,11 @@
   explain_free_fra:0 "Free France"
   newPlayer.15.t:0 "Free France"
   newPlayer.15.d:0 "Based on your army path you picked as regular France, this will determine which army path you may go down for free as Free France. Note that going Democratic or Conservative will prevent you from reaching your army path until January of 1940."
+
+  explain_regional_dev_soviets:0 "Regional Development Mechanic"
+  newPlayer.17.t:0 "Regional Development Mechanic"
+  newPlayer.17.d:0 "The Regional Development Mechanic can be found in the GOSPLAN decisions, where you will find 12 areas with their respective levels and upgrade progress. These levels are reflected in state modifiers, which get better the higher the level is. To upgrade a region, do focuses or decisions and click the upgrade button (yellow up arrow). This will upgrade the state modifiers of the regions and reset the progress to 0."
+
+  explain_eco_soviets:0 "The Soviet Economy"
+  newPlayer.18.t:0 "The Soviet Economy"
+  newPlayer.18.d:0 "The Soviet Economy law has been replaced by a dynamic modifier which you can modify mainly through your economy tree and decisions. You will notice that with this new tree, you can not finish it in time for Barb, which is intended. The Entire economy tree (light, heavy, defense) and all decisions lock on Barb start, which means you need to think about what focuses you need done. You can access the light/heavy/defense decisions in the GOSPLAN decision menu via clicking the 3 different blue buttons."

@@ -2,17 +2,13 @@ SOV_gosplan_decisions_category = {
 
 	SOV_big_fleet_program = {
         icon = generic_naval
-        days_mission_timeout = 1080
+        days_mission_timeout = 1460
         is_good = no
 		days_remove = 360
 
 		activation = {
 			has_country_flag = SOV_stalin_demands_ship_flag
 			original_tag = SOV
-		}
-
-		cancel_trigger  = {
-			has_country_flag = SOV_second_5_year_plan_completed
 		}
 
         available = {
@@ -32,16 +28,16 @@ SOV_gosplan_decisions_category = {
         }
         has_navy_size = {
                 unit = heavy_cruiser
-                size > 3
+                size > 2
             }
         or = {
             has_navy_size = {
                 unit = light_cruiser
-                size > 9
+                size > 6
             }
             has_navy_size = {
                 unit = destroyer
-                size > 39
+                size > 29
             }
         }
         has_navy_size = {
@@ -56,7 +52,7 @@ SOV_gosplan_decisions_category = {
         }
 
         timeout_effect = {
-            add_political_power = -100
+            add_political_power = -75
 			add_stability = -0.05
         }
 
@@ -81,7 +77,7 @@ SOV_gosplan_decisions_category = {
 		available = {
 			OR = {
 				has_equipment = {
-					light_tank_chassis > 7499
+					light_tank_chassis > 6999
 				}
 				has_equipment = {
 					medium_tank_chassis > 999
@@ -193,6 +189,10 @@ SOV_gosplan_decisions_category = {
 		visible = {
 			original_tag = SOV
 		}
+
+		cancel_trigger  = {
+			has_country_flag = SOV_great_patriotic_war_start
+		}
 		
 		timeout_effect = {
 			add_political_power = -50
@@ -253,7 +253,7 @@ SOV_gosplan_decisions_category = {
 		}
 
 		cancel_trigger  = {
-			has_country_flag = SOV_second_5_year_plan_completed
+			has_country_flag = SOV_great_patriotic_war_start
 		}
 		
 		timeout_effect = {

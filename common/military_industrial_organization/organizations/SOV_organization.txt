@@ -1580,7 +1580,7 @@ SOV_morozov_design_bureau_ac_organization = {
 		relative_position_id = generic_mio_trait_standardized_components
 
 		production_bonus = {
-			production_efficiency_cap_factor = 0.2
+			production_efficiency_cap_factor = 0.15
 		}
 	}
 
@@ -2710,7 +2710,7 @@ SOV_mig_design_bureau_organization = {
 				has_full_control_of_state = 251 #KUYBYSHEV
 			}
 			FROM = {
-				has_completed_focus = SOV_merge_aircraft_plants
+				has_completed_focus = SOV_share10
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_plant_no_28_flag }
@@ -2747,7 +2747,7 @@ SOV_mig_design_bureau_organization = {
 				has_full_control_of_state = 219 #MOSCOW
 			}
 			FROM = {
-				has_completed_focus = SOV_merge_aircraft_plants
+				has_completed_focus = SOV_share10
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_plant_no_150_flag }
@@ -2789,7 +2789,7 @@ SOV_mig_design_bureau_organization = {
 				has_full_control_of_state = 808 #RIGA
 			}
 			FROM = {
-				has_completed_focus = SOV_merge_aircraft_plants
+				has_completed_focus = SOV_share10
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_vef_plant_flag }
@@ -2883,7 +2883,7 @@ SOV_ilyushin_design_bureau_organization = {
 				has_full_control_of_state = 251 #KUYBYSHEV
 			}
 			FROM = {
-				has_completed_focus = SOV_merge_aircraft_plants
+				has_completed_focus = SOV_share10
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_plant_no_28_flag }
@@ -2920,7 +2920,7 @@ SOV_ilyushin_design_bureau_organization = {
 				has_full_control_of_state = 219 #MOSCOW
 			}
 			FROM = {
-				has_completed_focus = SOV_merge_aircraft_plants
+				has_completed_focus = SOV_share10
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_plant_no_150_flag }
@@ -2962,7 +2962,7 @@ SOV_ilyushin_design_bureau_organization = {
 				has_full_control_of_state = 808 #RIGA
 			}
 			FROM = {
-				has_completed_focus = SOV_merge_aircraft_plants
+				has_completed_focus = SOV_share10
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_vef_plant_flag }
@@ -3025,7 +3025,7 @@ SOV_yakovlev_design_bureau_organization = {
 				has_full_control_of_state = 251 #KUYBYSHEV
 			}
 			FROM = {
-				has_completed_focus = SOV_merge_aircraft_plants
+				has_completed_focus = SOV_share10
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_plant_no_28_flag }
@@ -3062,7 +3062,7 @@ SOV_yakovlev_design_bureau_organization = {
 				has_full_control_of_state = 219 #MOSCOW
 			}
 			FROM = {
-				has_completed_focus = SOV_merge_aircraft_plants
+				has_completed_focus = SOV_share10
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_plant_no_150_flag }
@@ -3104,7 +3104,7 @@ SOV_yakovlev_design_bureau_organization = {
 				has_full_control_of_state = 808 #RIGA
 			}
 			FROM = {
-				has_completed_focus = SOV_merge_aircraft_plants
+				has_completed_focus = SOV_share10
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_vef_plant_flag }
@@ -3503,7 +3503,7 @@ SOV_tupolev_design_bureau_organization = {
 				has_full_control_of_state = 251 #KUYBYSHEV
 			}
 			FROM = {
-				has_completed_focus = SOV_merge_aircraft_plants
+				has_completed_focus = SOV_share10
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_plant_no_28_flag }
@@ -3540,7 +3540,7 @@ SOV_tupolev_design_bureau_organization = {
 				has_full_control_of_state = 219 #MOSCOW
 			}
 			FROM = {
-				has_completed_focus = SOV_merge_aircraft_plants
+				has_completed_focus = SOV_share10
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_plant_no_150_flag }
@@ -3582,7 +3582,7 @@ SOV_tupolev_design_bureau_organization = {
 				has_full_control_of_state = 808 #RIGA
 			}
 			FROM = {
-				has_completed_focus = SOV_merge_aircraft_plants
+				has_completed_focus = SOV_share10
 			}
 			FROM = {
 				NOT = { has_country_flag = SOV_merge_vef_plant_flag }

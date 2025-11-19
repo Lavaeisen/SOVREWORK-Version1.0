@@ -239,7 +239,6 @@ characters = {
 				  }
 			  }
 			  available = {
-				  has_completed_focus = SOV_positive_heroism
 				  if = {
 					  limit = {
 						  has_character_flag = SOV_exiled_flag

@@ -81,9 +81,9 @@
   FRA_form_new_army:0 "Form New Army"
 
   #### TOOLTIP ####
-  FRA_coalition_tt:0 "§RIf completed before 'The Blum-Violette Proposal' and 'Expand the Citizenship' those focuses will bypass not gaining the bonuses.§W"
-  FRA_blum_proposal_tt:0 "§RComplete Ban the Leagues before this to stop protests.§W"
-  FRA_nationalize_industry_tt:0 "§RThis path will lock the Free France military tree until January of 1940 as it will take longer for the industry and army to prepare in Africa if you focus on the mainland.§W"
+  FRA_coalition_tt:0 "§RIf completed before 'The Blum-Violette Proposal' and 'Expand the Citizenship' those focuses will bypass not gaining the bonuses.§!"
+  FRA_blum_proposal_tt:0 "§RComplete Ban the Leagues before this to stop protests.§!"
+  FRA_nationalize_industry_tt:0 "§RThis path will lock the Free France military tree until January of 1940 as it will take longer for the industry and army to prepare in Africa if you focus on the mainland.§!"
   FRA_defensive_tt:0 "§RWARNING Going this path will make it expensive to attempt a Tank Free France Build§!"
   FRA_offensive_tt:0 "§RWARNING Going this path will make it expensive to attempt an Infantry and Special Forces Free France Build§!"
   FRA_revoke_the_matignon_agreements_desc:0 "Revoking these agreements with more than 25% communism will trigger a loss of either -50PP or, -5% Stability and adding 2.5% Communism Popularity.\n\n§RRemoving this before January of 1938 will also cause strikes.§!"

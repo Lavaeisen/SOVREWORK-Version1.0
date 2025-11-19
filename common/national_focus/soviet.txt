@@ -27,7 +27,7 @@
 		x = 4
 		y = 1
 		relative_position_id = SOV_defence1
-		cost = 2
+		cost = 1
 
 		ai_will_do = {
 			factor = 1
@@ -43,63 +43,79 @@
 
 		completion_reward = {
 			213 = {
-				add_extra_state_shared_building_slots = 2
+				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
 					type = dockyard
 					level = 2
 					instant_build = yes
 				}
 				add_building_construction = {
-						type = anti_air_building
-						level = 2
-						instant_build = yes
-					}
-					add_building_construction = {
-						type = naval_base
-						level = 2
-						instant_build = yes
-						province = 3134
-					}
-					add_building_construction = {
-						type = coastal_bunker
-						level = 2
-						instant_build = yes
-						province = 3134
-					}
-					set_state_flag = SOV_naval_bases_reinforced_flag
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = anti_air_building
+					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = naval_base
+					level = 2
+					instant_build = yes
+					province = 3134
+				}
+				add_building_construction = {
+					type = coastal_bunker
+					level = 2
+					instant_build = yes
+					province = 3134
+				}
+				set_state_flag = SOV_naval_bases_reinforced_flag
 			}
 			214 = {
-					add_building_construction = {
-						type = anti_air_building
-						level = 2
-						instant_build = yes
-					}
-					add_building_construction = {
-						type = naval_base
-						level = 1
-						instant_build = yes
-						province = 3338
-					}
-					add_building_construction = {
-						type = naval_base
-						level = 2
-						instant_build = yes
-						province = 312
-					}
-					add_building_construction = {
-						type = coastal_bunker
-						level = 2
-						instant_build = yes
-						province = 3338
-					}
-					add_building_construction = {
-						type = coastal_bunker
-						level = 2
-						instant_build = yes
-						province = 312
-					}
-					set_state_flag = SOV_naval_bases_reinforced_flag
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
 				}
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = anti_air_building
+					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = naval_base
+					level = 1
+					instant_build = yes
+					province = 3338
+				}
+				add_building_construction = {
+					type = naval_base
+					level = 2
+					instant_build = yes
+					province = 312
+				}
+				add_building_construction = {
+					type = coastal_bunker
+					level = 2
+					instant_build = yes
+					province = 3338
+					}
+				add_building_construction = {
+					type = coastal_bunker
+					level = 2
+					instant_build = yes
+					province = 312
+				}
+				set_state_flag = SOV_naval_bases_reinforced_flag
+			}
 				swap_ideas = {
 					remove_idea = SOV_Fragmented_Red_Fleet_1
 					add_idea = SOV_Fragmented_Red_Fleet_2
@@ -183,10 +199,15 @@
 					set_state_flag = SOV_naval_bases_reinforced_flag
 				}
 			137 = {
-				add_extra_state_shared_building_slots = 2
+				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
 					type = dockyard
 					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
 					instant_build = yes
 				}
 				add_building_construction = {
@@ -261,10 +282,15 @@
 
 		completion_reward = {
 			195 = {
-				add_extra_state_shared_building_slots = 2
+				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
 					type = dockyard
 					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
 					instant_build = yes
 				}
 				add_building_construction = {
@@ -346,10 +372,15 @@
 
 		completion_reward = {
 			408 = {
-				add_extra_state_shared_building_slots = 2
+				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
 					type = dockyard
 					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
 					instant_build = yes
 				}
 				add_building_construction = {
@@ -502,10 +533,15 @@
 					set_state_flag = SOV_naval_bases_reinforced_flag
 				}
 			137 = {
-				add_extra_state_shared_building_slots = 2
+				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
 					type = dockyard
 					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
 					instant_build = yes
 				}
 				add_building_construction = {
@@ -588,10 +624,15 @@
 
 		completion_reward = {
 			408 = {
-				add_extra_state_shared_building_slots = 2
+				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
 					type = dockyard
 					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
 					instant_build = yes
 				}
 				add_building_construction = {
@@ -1249,11 +1290,11 @@
 		}
 
 		completion_reward = {
-			add_political_power = 100
-			add_stability = -0.05
+			add_political_power = 100 
+			add_stability = 0.05
 			add_power_balance_value = {
 				id = SOV_purge_bop
-				value = -0.1
+				value = -0.2
 			}
 		}
 	}
@@ -1417,6 +1458,7 @@
 			}
 
 			custom_effect_tooltip = unlock_propaganda_campaign_tt
+			unlock_decision_tooltip = SOV_propaganda_peace
 			unlock_decision_tooltip = SOV_propaganda_knowledge
 			unlock_decision_tooltip = SOV_propaganda_builders_of_communism
 			custom_effect_tooltip = unlock_propaganda_campaign_slot_tt
@@ -1646,10 +1688,6 @@
 		}
 
 		completion_reward = {
-			add_power_balance_value = {
-				id = SOV_purge_bop
-				value = -0.25
-			}
 			add_political_power = 25
 			custom_effect_tooltip = SOV_big_purge_4_tt
 			set_country_flag = SOV_big_purge_decision4_flag
@@ -1707,7 +1745,6 @@
 
 		available = {
 			NOT = {has_completed_focus = SOV_pol_PURGE4}
-			has_completed_focus = SOV_pol_purge8
 		}
 
 		bypass = {
@@ -1741,7 +1778,7 @@
 
 		available = {
 			has_completed_focus = SOV_pol_purge9
-			has_political_power > 100
+			has_political_power > 50
 		}
 
 		available_if_capitulated = yes
@@ -1750,8 +1787,9 @@
 		}
 
 		completion_reward = {
-			add_political_power = -100
+			add_political_power = -50
 			custom_effect_tooltip = unlock_propaganda_campaign_tt
+			unlock_decision_tooltip = SOV_propaganda_happy_life
 			unlock_decision_tooltip = SOV_propaganda_for_the_motherland
 			unlock_decision_tooltip = SOV_propaganda_heroes_forward
 			custom_effect_tooltip = unlock_propaganda_campaign_slot_tt
@@ -2003,6 +2041,10 @@ focus = {
 		x = -9
 		y = 1
 		relative_position_id = SOV_pol_general1
+
+		allow_branch = {
+			NOT = { has_country_flag = SOV_great_patriotic_war_start }
+		}
 		cost = 1
 		ai_will_do = {
 			factor = 5
@@ -2026,8 +2068,12 @@ focus = {
 		icon = GFX_SOV_goal_military_in_spain
 		x = 5
 		y = 1
+
+		allow_branch = {
+			NOT = { has_country_flag = SOV_great_patriotic_war_start }
+		}
 		relative_position_id = SOV_pol_socialism_in_one_country
-		cost = 3
+		cost = 2
 		ai_will_do = {
 			factor = 5
 		}
@@ -2099,8 +2145,12 @@ focus = {
 		icon = GFX_SOV_rework65
 		x = 1
 		y = 1
+
+		allow_branch = {
+			NOT = { has_country_flag = SOV_great_patriotic_war_start }
+		}
 		relative_position_id = SOV_pol_socialism_in_one_country
-		cost = 2
+		cost = 1
 		ai_will_do = {
 			factor = 5
 		}
@@ -2167,8 +2217,12 @@ focus = {
 		icon = GFX_SOV_borrow_spanish_gold
 		x = 2
 		y = 1
+
+		allow_branch = {
+			NOT = { has_country_flag = SOV_great_patriotic_war_start }
+		}
 		relative_position_id = SOV_spain_small
-		cost = 5
+		cost = 1
 		ai_will_do = {
 			factor = 5
 		}
@@ -2200,6 +2254,10 @@ focus = {
 		icon = GFX_SOV_goal_operation_zet
 		x = -1
 		y = 1
+
+		allow_branch = {
+			NOT = { has_country_flag = SOV_great_patriotic_war_start }
+		}
 		relative_position_id = SOV_pol_socialism_in_one_country
 		cost = 2
 		ai_will_do = {
@@ -2283,6 +2341,10 @@ focus = {
 		icon = GFX_SOV_protect_the_east
 		x = -5
 		y = 1
+
+		allow_branch = {
+			NOT = { has_country_flag = SOV_great_patriotic_war_start }
+		}
 		relative_position_id = SOV_pol_socialism_in_one_country
 		cost = 3
 		ai_will_do = {
@@ -2365,6 +2427,10 @@ focus = {
 		icon = GFX_SOV_rework112
 		x = -1
 		y = 1
+
+		allow_branch = {
+			NOT = { has_country_flag = SOV_great_patriotic_war_start }
+		}
 		relative_position_id = SOV_china_big
 		cost = 5
 		ai_will_do = {
@@ -2433,6 +2499,10 @@ focus = {
 		mutually_exclusive = { focus = SOV_japan_war focus = SOV_pol_china_victory }
 		x = 1
 		y = 1
+
+		allow_branch = {
+			NOT = { has_country_flag = SOV_great_patriotic_war_start }
+		}
 		relative_position_id = SOV_china_big
 		available = {
 			OR = {
@@ -2478,6 +2548,10 @@ focus = {
 		mutually_exclusive = { focus = SOV_japan_peace }
 		x = 3
 		y = 1
+
+		allow_branch = {
+			NOT = { has_country_flag = SOV_great_patriotic_war_start }
+		}
 		relative_position_id = SOV_china_big
 		available = {
 			always = no
@@ -2498,6 +2572,10 @@ focus = {
 		icon = GFX_SOV_rework10
 		x = 1
 		y = 4
+
+		allow_branch = {
+			NOT = { has_country_flag = SOV_great_patriotic_war_start }
+		}
 		relative_position_id = SOV_pol_socialism_in_one_country
 		cost = 5
 		ai_will_do = {
@@ -2553,6 +2631,10 @@ focus = {
 		icon = GFX_SOV_rework86
 		x = 0
 		y = 1
+
+		allow_branch = {
+			NOT = { has_country_flag = SOV_great_patriotic_war_start }
+		}
 		relative_position_id = SOV_pol_triple_alliance
 		cost = 5
 		ai_will_do = {
@@ -2579,6 +2661,10 @@ focus = {
 		icon = GFX_SOV_rework64
 		x = 1
 		y = 1
+
+		allow_branch = {
+			NOT = { has_country_flag = SOV_great_patriotic_war_start }
+		}
 		relative_position_id = SOV_increased_allied_trade
 		cost = 5
 		ai_will_do = {
@@ -2615,6 +2701,10 @@ focus = {
 		icon = GFX_SOV_rework80
 		x = 2
 		y = 1
+
+		allow_branch = {
+			NOT = { has_country_flag = SOV_great_patriotic_war_start }
+		}
 		relative_position_id = SOV_pol_triple_alliance
 		cost = 5
 		ai_will_do = {
@@ -2648,6 +2738,10 @@ focus = {
 		prerequisite = { focus = SOV_pol_embargo_axis }
 		x = 0
 		y = 2
+
+		allow_branch = {
+			NOT = { has_country_flag = SOV_great_patriotic_war_start }
+		}
 		relative_position_id = SOV_hasten_military_buildup
 		cost = 1
 
@@ -2748,6 +2842,10 @@ focus = {
 		icon = GFX_SOV_rework99
 		x = -1
 		y = 4
+
+		allow_branch = {
+			NOT = { has_country_flag = SOV_great_patriotic_war_start }
+		}
 		relative_position_id = SOV_pol_socialism_in_one_country
 		cost = 0
 		ai_will_do = {
@@ -2776,6 +2874,10 @@ focus = {
 		icon = GFX_SOV_rework101
 		x = -1
 		y = 1
+
+		allow_branch = {
+			NOT = { has_country_flag = SOV_great_patriotic_war_start }
+		}
 		relative_position_id = SOV_pol_molotov_ribbentrop_pact
 		cost = 1
 		ai_will_do = {
@@ -2822,6 +2924,10 @@ focus = {
 		icon = GFX_SOV_rework102
 		x = -1
 		y = 1
+
+		allow_branch = {
+			NOT = { has_country_flag = SOV_great_patriotic_war_start }
+		}
 		relative_position_id = SOV_pol_german_trade_treaty
 		cost = 2
 		ai_will_do = {
@@ -2951,6 +3057,10 @@ focus = {
 		icon = GFX_SOV_rework114
 		x = 1
 		y = 1
+
+		allow_branch = {
+			NOT = { has_country_flag = SOV_great_patriotic_war_start }
+		}
 		relative_position_id = SOV_pol_german_trade_treaty
 		cost = 2
 		ai_will_do = {
@@ -3007,6 +3117,10 @@ focus = {
 		prerequisite = { focus = SOV_pol_molotov_ribbentrop_pact }
 		x = -3
 		y = 1
+
+		allow_branch = {
+			NOT = { has_country_flag = SOV_great_patriotic_war_start }
+		}
 		relative_position_id = SOV_pol_molotov_ribbentrop_pact
 		cost = 2
 
@@ -3123,6 +3237,10 @@ focus = {
 		icon = GFX_SOV_rework122
 		x = 1
 		y = 3
+
+		allow_branch = {
+			NOT = { has_country_flag = SOV_great_patriotic_war_start }
+		}
 		relative_position_id = SOV_pol_molotov_ribbentrop_pact
 		cost = 0
 		ai_will_do = {
@@ -3161,6 +3279,10 @@ focus = {
 		icon = GFX_SOV_rework156
 		x = -1
 		y = 1
+
+		allow_branch = {
+			NOT = { has_country_flag = SOV_great_patriotic_war_start }
+		}
 		relative_position_id = SOV_prepare_expansion
 		cost = 1
 		ai_will_do = {
@@ -3215,6 +3337,10 @@ focus = {
 		icon = GFX_SOV_goal_baltic_security
 		x = 1
 		y = 1
+
+		allow_branch = {
+			NOT = { has_country_flag = SOV_great_patriotic_war_start }
+		}
 		relative_position_id = SOV_prepare_expansion
 		cost = 5
 		ai_will_do = {
@@ -3283,6 +3409,10 @@ focus = {
 		prerequisite = { focus = SOV_pol_claims_on_baltics }
 		x = -1
 		y = 1
+
+		allow_branch = {
+			NOT = { has_country_flag = SOV_great_patriotic_war_start }
+		}
 		relative_position_id = SOV_pol_claims_on_baltics
 		cost = 5
 		ai_will_do = {
@@ -3291,6 +3421,7 @@ focus = {
 		
 		available = {
 			NOT = { has_war_with = GER }
+			has_completed_focus = SOV_secure_leningrad
 		}
 		
 		bypass = {
@@ -3337,6 +3468,10 @@ focus = {
 		prerequisite = { focus = SOV_pol_integrate_new_conquests }
 		x = -1
 		y = 1
+
+		allow_branch = {
+			NOT = { has_country_flag = SOV_great_patriotic_war_start }
+		}
 		relative_position_id = SOV_pol_integrate_new_conquests
 		mutually_exclusive = { focus = SOV_pol_plunder_new_conquests }
 		cost = 3
@@ -3406,6 +3541,10 @@ focus = {
 		cost = 3
 		x = 1
 		y = 1
+
+		allow_branch = {
+			NOT = { has_country_flag = SOV_great_patriotic_war_start }
+		}
 		relative_position_id = SOV_pol_integrate_new_conquests
 
 		available = {
@@ -3500,6 +3639,10 @@ focus = {
 		mutually_exclusive = { focus = SOV_pol_improve_fortifications }
 		x = 0
 		y = 1
+
+		allow_branch = {
+			NOT = { has_country_flag = SOV_great_patriotic_war_start }
+		}
 		relative_position_id = SOV_pol_improve_new_conquests
 		cost = 3
 		ai_will_do = {
@@ -3655,6 +3798,10 @@ focus = {
 		mutually_exclusive = { focus = SOV_pol_dismantle_stalin_line }
 		x = 0
 		y = 1
+
+		allow_branch = {
+			NOT = { has_country_flag = SOV_great_patriotic_war_start }
+		}
 		relative_position_id = SOV_pol_plunder_new_conquests
 		cost = 3
 		ai_will_do = {
@@ -4199,8 +4346,8 @@ focus = {
                 remove_ideas = trotskyite_plot_purged2
             }
             IF = {
-                LIMIT = {has_idea = trotskyite_plot_purged2}
-                remove_ideas = trotskyite_plot_purged2
+                LIMIT = {has_idea = trotskyite_plot_purged1}
+                remove_ideas = trotskyite_plot_purged1
             }
 
             IF = {
@@ -6338,7 +6485,7 @@ focus = {
 		x = -3
 		y = 1
 		relative_position_id = SOV_eco_empower_tolkachi
-		cost = 2
+		cost = 1
 		ai_will_do = {
 			factor = 5
 		}
@@ -7115,7 +7262,7 @@ focus = {
 		x = 1
 		y = 1
 		relative_position_id = SOV_light_limited_foreign_concessions
-		cost = 10
+		cost = 8
 
 		allow_branch = {
 			NOT = { has_country_flag = SOV_great_patriotic_war_start }
@@ -7983,7 +8130,7 @@ focus = {
 			NOT = { has_country_flag = SOV_great_patriotic_war_start }
 		}
 		relative_position_id = SOV_heavy_wealth_of_the_motherland
-		cost = 3
+		cost = 2
 		completion_reward = {
 			add_resource = {
 				type = oil
@@ -8484,15 +8631,12 @@ focus = {
 		x = 0
 		y = 1
 		relative_position_id = SOV_heavy_breadbasket_of_the_union
-		cost = 5
+		cost = 3
 
 		allow_branch = {
 			NOT = { has_country_flag = SOV_great_patriotic_war_start }
 		}
-		completion_reward = {
-			custom_effect_tooltip = SOV_more_decisions_generic_tt
-			custom_effect_tooltip = generic_skip_one_line_tt
-			
+		completion_reward = {			
 			213 = {
 				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
@@ -8507,7 +8651,7 @@ focus = {
 				}
 				add_building_construction = {
 					type = naval_base
-					level = 2
+					level = 4
 					instant_build = yes
 					province = 3134
 				}
@@ -8526,7 +8670,7 @@ focus = {
 				}
 				add_building_construction = {
 					type = naval_base
-					level = 2
+					level = 4
 					instant_build = yes
 					province = 3338
 				}
@@ -9814,6 +9958,7 @@ focus = {
 		relative_position_id = SOV_heavy_industrial_expansion
 		cost = 5
 		completion_reward = {
+
 			custom_effect_tooltip = SOV_generic_modify_command_economy_tt
 			custom_effect_tooltip = SOV_stability_5_tt
 			add_to_variable = { SOV_command_economy_stability_factor_var = 0.05 }
@@ -9825,6 +9970,11 @@ focus = {
 			add_to_variable = { SOV_command_economy_industrial_capacity_dockyard_var = 0.05 }
 			custom_effect_tooltip = SOV_efficiency_cap_3_tt
 			add_to_variable = { SOV_command_economy_production_factory_max_efficiency_factor_var = 0.03 }
+
+			add_days_mission_timeout = {
+                mission = SOV_second_5_year_plan_deadline
+                days = 260
+            }
 		}
 	}
 	
@@ -9962,6 +10112,17 @@ focus = {
 				add_to_variable = { SOV_command_economy_local_resources_factor_var = 0.1 }
 				
 				custom_effect_tooltip = generic_skip_one_line_tt
+				add_resource = {
+					type = aluminium
+					amount = 250
+					state = 566
+				}
+				add_resource = {
+					type = aluminium
+					amount = 300
+					state = 564
+				}
+
 				add_tech_bonus = {
 					name = SOV_modernize_extraction_equipment
 					bonus = 0.5
@@ -9977,28 +10138,8 @@ focus = {
 					var = var_SOV_second_5_year_plan_progress_bar_counter
 					max = 100
 				}
-				add_to_variable = { SOV_gosplan_gui_dirty_var = 1 }
-				
-			if = {
-				limit = {
-					check_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 99 compare = greater_than }
-					NOT = { has_country_flag = SOV_second_5_year_plan_completed }
-				}
-				country_event = { id = soviet.600 }
-				set_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 0 }
-				set_country_flag = SOV_second_5_year_plan_completed
-			}
-			else_if = {
-				limit = {
-					check_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 99 compare = greater_than }
-					has_country_flag = SOV_second_5_year_plan_completed
-				}
-				country_event = { id = soviet.699 }
-				set_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 0 }
-			}
-
-				
-				} else = {
+				add_to_variable = { SOV_gosplan_gui_dirty_var = 1 }				
+			} else = {
 					custom_effect_tooltip = SOV_generic_modify_command_economy_tt
 					custom_effect_tooltip = SOV_resource_gain_efficiency_5_tt
 					add_to_variable = { SOV_command_economy_local_resources_factor_var = 0.05 }
@@ -10011,6 +10152,17 @@ focus = {
 					category = excavation_tech
 				}
 				custom_effect_tooltip = generic_skip_one_line_tt
+
+				add_resource = {
+					type = aluminium
+					amount = 200
+					state = 566
+				}
+				add_resource = {
+					type = aluminium
+					amount = 300
+					state = 564
+				}
 				
 				
 				custom_effect_tooltip = SOV_increase_5_year_plan_2_tt 
@@ -10021,7 +10173,8 @@ focus = {
 					max = 100
 				}
 				add_to_variable = { SOV_gosplan_gui_dirty_var = 1 }
-				
+			}
+
 			if = {
 				limit = {
 					check_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 99 compare = greater_than }
@@ -10038,7 +10191,6 @@ focus = {
 				}
 				country_event = { id = soviet.699 }
 				set_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 0 }
-			}
 			}
 		}
 	}
@@ -10150,7 +10302,7 @@ focus = {
 			
 			custom_effect_tooltip = SOV_generic_modify_ukraine_east_tt
 			custom_effect_tooltip = SOV_regional_development_20_tt
-			add_to_variable = { var_ukraine_east_dev_map_counter = 30 }
+			add_to_variable = { var_ukraine_east_dev_map_counter = 20 }
 			add_to_variable = { SOV_gosplan_gui_dirty_var = 1 }
 			clamp_variable = {
 				var = var_ukraine_east_dev_map_counter 
@@ -10224,6 +10376,24 @@ focus = {
 				max = 100
 			}
 			add_to_variable = { SOV_gosplan_gui_dirty_var = 1 }
+
+			if = {
+				limit = {
+					check_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 99 compare = greater_than }
+					NOT = { has_country_flag = SOV_second_5_year_plan_completed }
+				}
+				country_event = { id = soviet.600 }
+				set_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 0 }
+				set_country_flag = SOV_second_5_year_plan_completed
+			}
+			else_if = {
+				limit = {
+					check_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 99 compare = greater_than }
+					has_country_flag = SOV_second_5_year_plan_completed
+				}
+				country_event = { id = soviet.699 }
+				set_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 0 }
+			}
 		}
 	}
 	
@@ -10265,6 +10435,24 @@ focus = {
 				max = 100
 			}
 			add_to_variable = { SOV_gosplan_gui_dirty_var = 1 }
+
+			if = {
+				limit = {
+					check_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 99 compare = greater_than }
+					NOT = { has_country_flag = SOV_second_5_year_plan_completed }
+				}
+				country_event = { id = soviet.600 }
+				set_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 0 }
+				set_country_flag = SOV_second_5_year_plan_completed
+			}
+			else_if = {
+				limit = {
+					check_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 99 compare = greater_than }
+					has_country_flag = SOV_second_5_year_plan_completed
+				}
+				country_event = { id = soviet.699 }
+				set_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 0 }
+			}
 		}
 	}
 	
@@ -10489,6 +10677,24 @@ focus = {
 				max = 100
 			}
 			add_to_variable = { SOV_gosplan_gui_dirty_var = 1 }
+
+			if = {
+				limit = {
+					check_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 99 compare = greater_than }
+					NOT = { has_country_flag = SOV_second_5_year_plan_completed }
+				}
+				country_event = { id = soviet.600 }
+				set_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 0 }
+				set_country_flag = SOV_second_5_year_plan_completed
+			}
+			else_if = {
+				limit = {
+					check_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 99 compare = greater_than }
+					has_country_flag = SOV_second_5_year_plan_completed
+				}
+				country_event = { id = soviet.699 }
+				set_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 0 }
+			}
 		}
 	}
 	
@@ -10705,7 +10911,7 @@ focus = {
 		}
 		
 		available = {
-			num_of_factories > 500
+			num_of_factories > 650
 			has_stability > 0.7
 			has_war = no
 			communism > 0.95
@@ -11083,7 +11289,7 @@ focus = {
 		cost = 4
 		completion_reward = {
 			579 = {
-				add_extra_state_shared_building_slots = 3
+				add_extra_state_shared_building_slots = 4
 				add_building_construction = {
 					type = infrastructure
 					level = 2
@@ -11129,6 +11335,24 @@ focus = {
 				max = 100
 			}
 			add_to_variable = { SOV_gosplan_gui_dirty_var = 1 }
+
+			if = {
+				limit = {
+					check_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 99 compare = greater_than }
+					NOT = { has_country_flag = SOV_second_5_year_plan_completed }
+				}
+				country_event = { id = soviet.600 }
+				set_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 0 }
+				set_country_flag = SOV_second_5_year_plan_completed
+			}
+			else_if = {
+				limit = {
+					check_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 99 compare = greater_than }
+					has_country_flag = SOV_second_5_year_plan_completed
+				}
+				country_event = { id = soviet.699 }
+				set_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 0 }
+			}
 		}
 	}
 	
@@ -11154,7 +11378,7 @@ focus = {
 			custom_effect_tooltip = generic_skip_one_line_tt
 			
 			579 = {
-				add_extra_state_shared_building_slots = 2
+				add_extra_state_shared_building_slots = 4
 				add_building_construction = {
 					type = infrastructure
 					level = 2
@@ -11242,6 +11466,24 @@ focus = {
 				max = 100
 			}
 			add_to_variable = { SOV_gosplan_gui_dirty_var = 1 }
+
+			if = {
+				limit = {
+					check_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 99 compare = greater_than }
+					NOT = { has_country_flag = SOV_second_5_year_plan_completed }
+				}
+				country_event = { id = soviet.600 }
+				set_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 0 }
+				set_country_flag = SOV_second_5_year_plan_completed
+			}
+			else_if = {
+				limit = {
+					check_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 99 compare = greater_than }
+					has_country_flag = SOV_second_5_year_plan_completed
+				}
+				country_event = { id = soviet.699 }
+				set_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 0 }
+			}
 		}
 	}
 	
@@ -11263,7 +11505,7 @@ focus = {
 		
 		relative_position_id = SOV_heavy_special_settlements
 		cost = 4
-		completion_reward = {		
+		completion_reward = {	
 			custom_effect_tooltip = SOV_generic_modify_command_economy_tt
 			custom_effect_tooltip = SOV_weekly_stability_-01_tt
 			add_to_variable = { SOV_command_economy_stability_gain_factor_var = -0.001 }
@@ -11537,7 +11779,7 @@ focus = {
 			add_to_variable = { SOV_gosplan_gui_dirty_var = 1 }
 			add_to_variable = { var_siberia_west_dev_map_counter = 30 }
 			clamp_variable = {
-				var = var_siberia_east_dev_map_counter
+				var = var_siberia_west_dev_map_counter
 				max = 100
 			}
 			custom_effect_tooltip = SOV_generic_modify_siberia_west_tt
@@ -11749,10 +11991,10 @@ focus = {
 					limit = {
 						NOT = { has_country_flag = SOV_second_5_year_plan_completed }
 					}
-					add_extra_state_shared_building_slots = 3
+					add_extra_state_shared_building_slots = 4
 					add_building_construction = {
 						type = steel_refinery
-						level = 1
+						level = 2
 						instant_build = yes
 					}
 					add_building_construction = {
@@ -11761,10 +12003,10 @@ focus = {
 						instant_build = yes
 					}
 				} else = {
-					add_extra_state_shared_building_slots = 3
+					add_extra_state_shared_building_slots = 4
 					add_building_construction = {
 						type = steel_refinery
-						level = 1
+						level = 2
 						instant_build = yes
 					}
 					add_building_construction = {
@@ -11812,6 +12054,24 @@ focus = {
 				max = 100
 			}
 			add_to_variable = { SOV_gosplan_gui_dirty_var = 1 }
+
+			if = {
+				limit = {
+					check_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 99 compare = greater_than }
+					NOT = { has_country_flag = SOV_second_5_year_plan_completed }
+				}
+				country_event = { id = soviet.600 }
+				set_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 0 }
+				set_country_flag = SOV_second_5_year_plan_completed
+			}
+			else_if = {
+				limit = {
+					check_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 99 compare = greater_than }
+					has_country_flag = SOV_second_5_year_plan_completed
+				}
+				country_event = { id = soviet.699 }
+				set_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 0 }
+			}
 		}
 	}
 	
@@ -11892,6 +12152,24 @@ focus = {
 				max = 100
 			}
 			add_to_variable = { SOV_gosplan_gui_dirty_var = 1 }
+
+			if = {
+				limit = {
+					check_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 99 compare = greater_than }
+					NOT = { has_country_flag = SOV_second_5_year_plan_completed }
+				}
+				country_event = { id = soviet.600 }
+				set_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 0 }
+				set_country_flag = SOV_second_5_year_plan_completed
+			}
+			else_if = {
+				limit = {
+					check_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 99 compare = greater_than }
+					has_country_flag = SOV_second_5_year_plan_completed
+				}
+				country_event = { id = soviet.699 }
+				set_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 0 }
+			}
 		}
 	}
 	
@@ -12104,7 +12382,7 @@ focus = {
 					limit = {
 						NOT = { has_country_flag = SOV_second_5_year_plan_completed }
 					}
-					add_extra_state_shared_building_slots = 2
+					add_extra_state_shareid_building_slots = 2
 					add_building_construction = {
 						type = industrial_complex
 						level = 2
@@ -12276,7 +12554,7 @@ focus = {
 				add_to_variable = { SOV_gosplan_gui_dirty_var = 1 }
 				add_to_variable = { var_siberia_west_dev_map_counter = 10 }
 				clamp_variable = {
-					var = var_siberia_east_dev_map_counter
+					var = var_siberia_west_dev_map_counter
 					max = 100
 				}
 				custom_effect_tooltip = SOV_generic_modify_siberia_west_tt
@@ -12342,6 +12620,24 @@ focus = {
 
 					set_country_flag = SOV_steel_refinery_specialisation_active
 				}
+
+			if = {
+				limit = {
+					check_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 99 compare = greater_than }
+					NOT = { has_country_flag = SOV_second_5_year_plan_completed }
+				}
+				country_event = { id = soviet.600 }
+				set_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 0 }
+				set_country_flag = SOV_second_5_year_plan_completed
+			}
+			else_if = {
+				limit = {
+					check_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 99 compare = greater_than }
+					has_country_flag = SOV_second_5_year_plan_completed
+				}
+				country_event = { id = soviet.699 }
+				set_variable = { var_SOV_second_5_year_plan_progress_bar_counter = 0 }
+			}
 		}
 	}
 	
@@ -12373,10 +12669,10 @@ focus = {
 				}
 				582 = {
 					add_extra_state_shared_building_slots = 1
-					add_building_construction = {
-						type = steel_refinery
-						level = 1
-						instant_build = yes
+					add_resource = {
+						type = steel
+						amount = 300
+						state = 582
 					}
 				}
 			}
@@ -12385,10 +12681,10 @@ focus = {
 				}
 				582 = {
 					add_extra_state_shared_building_slots = 2
-					add_building_construction = {
-						type = steel_refinery
-						level = 2
-						instant_build = yes
+					add_resource = {
+						type = steel
+						amount = 500
+						state = 582
 					}
 				}
 				add_victory_points = {
@@ -12400,11 +12696,11 @@ focus = {
 				limit = { check_variable = { SOV_var_magnitogorsk_development = 3 compare = equals }
 				}
 				582 = {
-					add_extra_state_shared_building_slots = 3
-					add_building_construction = {
-						type = steel_refinery
-						level = 3
-						instant_build = yes
+					add_extra_state_shared_building_slots = 2
+					add_resource = {
+						type = steel
+						amount = 700
+						state = 582
 					}
 				}
 				add_victory_points = {
@@ -12416,11 +12712,11 @@ focus = {
 				limit = { check_variable = { SOV_var_magnitogorsk_development = 4 compare = equals }
 				}
 				582 = {
-					add_extra_state_shared_building_slots = 4
-					add_building_construction = {
-						type = steel_refinery
-						level = 4
-						instant_build = yes
+					add_extra_state_shared_building_slots = 3
+					add_resource = {
+						type = steel
+						amount = 900
+						state = 582
 					}
 				}
 				add_victory_points = {
@@ -12432,11 +12728,11 @@ focus = {
 				limit = { check_variable = { SOV_var_magnitogorsk_development = 5 compare = equals }
 				}
 				582 = {
-					add_extra_state_shared_building_slots = 5
-					add_building_construction = {
-						type = steel_refinery
-						level = 5
-						instant_build = yes
+					add_extra_state_shared_building_slots = 3
+					add_resource = {
+						type = steel
+						amount = 1100
+						state = 582
 					}
 				}
 				add_victory_points = {
@@ -12448,11 +12744,11 @@ focus = {
 				limit = { check_variable = { SOV_var_magnitogorsk_development = 6 compare = equals }
 				}
 				582 = {
-					add_extra_state_shared_building_slots = 6
-					add_building_construction = {
-						type = steel_refinery
-						level = 6
-						instant_build = yes
+					add_extra_state_shared_building_slots = 4
+					add_resource = {
+						type = steel
+						amount = 1300
+						state = 582
 					}
 				}
 				add_victory_points = {
@@ -12464,11 +12760,11 @@ focus = {
 				limit = { check_variable = { SOV_var_magnitogorsk_development = 7 compare = equals }
 				}
 				582 = {
-					add_extra_state_shared_building_slots = 7
-					add_building_construction = {
-						type = steel_refinery
-						level = 7
-						instant_build = yes
+					add_extra_state_shared_building_slots = 5
+					add_resource = {
+						type = steel
+						amount = 1500
+						state = 582
 					}
 				}
 				add_victory_points = {
@@ -12675,7 +12971,7 @@ focus = {
 				limit = { check_variable = { SOV_var_norilsk_development = 1 compare = equals }
 				}
 				579 = {
-					add_extra_state_shared_building_slots = 1
+					add_extra_state_shared_building_slots = 2
 					add_building_construction = {
 						type = infrastructure
 						level = 1
@@ -12697,7 +12993,7 @@ focus = {
 				limit = { check_variable = { SOV_var_norilsk_development = 2 compare = equals }
 				}
 				579 = {
-					add_extra_state_shared_building_slots = 2
+					add_extra_state_shared_building_slots = 4
 					add_building_construction = {
 						type = infrastructure
 						level = 1
@@ -12723,7 +13019,7 @@ focus = {
 				limit = { check_variable = { SOV_var_norilsk_development = 3 compare = equals }
 				}
 				579 = {
-					add_extra_state_shared_building_slots = 3
+					add_extra_state_shared_building_slots = 6
 					add_building_construction = {
 						type = infrastructure
 						level = 2
@@ -12749,7 +13045,7 @@ focus = {
 				limit = { check_variable = { SOV_var_norilsk_development = 4 compare = equals }
 				}
 				579 = {
-					add_extra_state_shared_building_slots = 4
+					add_extra_state_shared_building_slots = 8
 					add_building_construction = {
 						type = infrastructure
 						level = 2
@@ -12775,7 +13071,7 @@ focus = {
 				limit = { check_variable = { SOV_var_norilsk_development = 5 compare = equals }
 				}
 				579 = {
-					add_extra_state_shared_building_slots = 5
+					add_extra_state_shared_building_slots = 10
 					add_building_construction = {
 						type = infrastructure
 						level = 2
@@ -12801,7 +13097,7 @@ focus = {
 				limit = { check_variable = { SOV_var_norilsk_development = 6 compare = equals }
 				}
 				579 = {
-					add_extra_state_shared_building_slots = 6
+					add_extra_state_shared_building_slots = 12
 					add_building_construction = {
 						type = infrastructure
 						level = 3
@@ -12827,7 +13123,7 @@ focus = {
 				limit = { check_variable = { SOV_var_norilsk_development = 7 compare = equals }
 				}
 				579 = {
-					add_extra_state_shared_building_slots = 7
+					add_extra_state_shared_building_slots = 14
 					add_building_construction = {
 						type = infrastructure
 						level = 3
@@ -13023,11 +13319,11 @@ focus = {
 
 			custom_effect_tooltip = SOV_red_army_cavalry_defence_factor_-15_tt
 			add_to_variable = { SOV_red_army_cavalry_defence_factor_var = -0.15 }
-
-			add_timed_idea = {
-				idea = SOV_tank_temp
-				days = 180
-			}
+			
+			custom_effect_tooltip = SOV_red_army_armor_attack_factor_025_tt
+			add_to_variable = { SOV_red_army_armor_attack_factor_var = 0.025 }
+			custom_effect_tooltip = SOV_red_army_armor_defence_025_tt
+			add_to_variable = { SOV_red_army_armor_defence_var = 0.025 }
 		}
 	}
 
@@ -13404,11 +13700,6 @@ focus = {
 		}
 
 		available = {
-			OR = {
-				has_war_with = GER
-				has_war_with = ITA
-				#has_war_with = JAP
-			}
 		}
 
 		allow_branch = {
@@ -14169,7 +14460,9 @@ focus = {
 				name = GER_mech
 				bonus = 1
 				uses = 2
-				category = cat_armored_cars
+				technology = armored_car1
+				technology = armored_car2
+				technology = armored_car3
 			}
 		}
 	}
@@ -14415,7 +14708,7 @@ focus = {
 		}
 
 		completion_reward = {
-			air_experience = 100
+			air_experience = 25
 		}
 	}
 
@@ -14722,7 +15015,9 @@ focus = {
 		}
 
 		completion_reward = {
+			custom_effect_tooltip = SOV_more_decisions_generic_tt
 			air_experience = 75
+			custom_effect_tooltip = generic_skip_one_line_tt
 			custom_effect_tooltip = SOV_modernize_aircraft_facilities_tt
 			add_breakthrough_progress = {
 				specialization = specialization_air
@@ -14784,7 +15079,7 @@ focus = {
 					load_oob = "SOV_night_witches_nsb"
 				}
 			}
-			air_experience = 50
+			air_experience = 75
 			set_rule = {
 				can_generate_female_aces = yes
 			}
@@ -14793,7 +15088,6 @@ focus = {
 
 	focus = {
 		id = SOV_share7
-		prerequisite = { focus = SOV_share5 }
 		prerequisite = { focus = SOV_yak3 }
 		icon = GFX_SOV_new_plane_model
 		x = 0
@@ -14818,7 +15112,7 @@ focus = {
 			add_tech_bonus = {
 					name = fighter_bonus
 					bonus = 0.5
-					ahead_reduction = 0.25
+					ahead_reduction = 0.2
 					uses = 1
 					category = light_fighter
 				}
@@ -14827,7 +15121,6 @@ focus = {
 
 	focus = {
 		id = SOV_share9
-		prerequisite = { focus = SOV_share6 }
 		prerequisite = { focus = SOV_pe3 }
 		icon = GFX_SOV_strat_bomber_doctrine
 		x = 0
@@ -14878,8 +15171,6 @@ focus = {
 		}
 
 		completion_reward = {
-			custom_effect_tooltip = SOV_more_decisions_generic_tt
-			
 			add_research_slot = 1
 			custom_effect_tooltip = generic_skip_one_line_tt
 
@@ -15044,6 +15335,177 @@ focus = {
 	}
 
 	focus = {
+		id = SOV_the_road_of_life
+		icon = GFX_focus_SOV_the_road_of_life
+		prerequisite = { focus = SOV_war_mobilisation }
+		x = 1
+		y = 1
+		relative_position_id = SOV_war_mobilisation
+		cost = 5
+
+		available = {
+			OR = {
+				195 = { #LENINGRAD
+					is_controlled_by = ROOT
+					any_neighbor_state = {
+						is_owned_by = ROOT
+						NOT = { is_fully_controlled_by = ROOT }
+					}
+				}
+				219 = { #MOSCOW
+					is_controlled_by = ROOT
+					any_neighbor_state = {
+						is_owned_by = ROOT
+						NOT = { is_fully_controlled_by = ROOT }
+					}
+				}
+				217 = { #STALINGRAD
+					is_controlled_by = ROOT
+					any_neighbor_state = {
+						is_owned_by = ROOT
+						NOT = { is_fully_controlled_by = ROOT }
+					}
+				}
+				137 = { #SEVASTOPOL
+					is_controlled_by = ROOT
+					any_neighbor_state = {
+						is_owned_by = ROOT
+						NOT = { is_fully_controlled_by = ROOT }
+					}
+				}
+				202 = { #Kiev
+					is_controlled_by = ROOT
+					any_neighbor_state = {
+						is_owned_by = ROOT
+						NOT = { is_fully_controlled_by = ROOT }
+					}
+				}
+			}
+		}
+		
+		search_filters = {}
+
+		completion_reward = {
+			add_timed_idea = {
+				idea = SOV_the_road_of_life_ns
+				days = 730
+			}
+		}
+	}
+	
+	focus = {
+		id = SOV_found_state_defense_committee
+		icon = GFX_SOV_start_3_5_year_plan
+		prerequisite = { focus = SOV_war_mobilisation }
+		x = 4
+		y = 1
+
+		allow_branch = {
+			has_country_flag = SOV_great_patriotic_war_start
+		}
+		relative_position_id = SOV_war_mobilisation
+		cost = 5
+		
+		available = {
+		}
+
+		completion_reward = {
+			add_offsite_building = { type = arms_factory level = 15 }
+			add_ideas = sov_state_defense_committee
+		}
+	}
+
+	focus = {
+		id = SOV_coordinate_industry
+		icon = GFX_SOV_increase_production
+		prerequisite = { focus = SOV_found_state_defense_committee }
+		x = 5
+		y = 1
+		relative_position_id = SOV_found_state_defense_committee
+		cost = 3
+
+		allow_branch = {
+			has_country_flag = SOV_great_patriotic_war_start
+		}
+		
+		available = {
+			surrender_progress > 0.25
+			casualties > 1000000
+		}
+
+		completion_reward = {
+			add_timed_idea = { idea = SOV_coordinate_industry_idea days = 270 }
+			add_offsite_building = { type = industrial_complex level = 20 }
+			add_offsite_building = { type = arms_factory level = 25 }
+		}
+	}
+	
+	focus = {
+		id = SOV_focus_forced_labour
+		icon = GFX_SOV_great_archipelago
+		prerequisite = { focus = SOV_coordinate_industry }
+		x = 0
+		y = 1
+		relative_position_id = SOV_coordinate_industry
+		cost = 3
+		ai_will_do = {
+			factor = 5
+		}
+
+		allow_branch = {
+			has_country_flag = SOV_great_patriotic_war_start
+		}
+
+		available_if_capitulated = yes
+		
+		available = {
+			surrender_progress > 0.3
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = SOV_generic_modify_command_economy_tt
+			
+			custom_effect_tooltip = SOV_weekly_stability_-01_tt
+			add_to_variable = { SOV_command_economy_stability_gain_factor_var = -0.001 }
+			custom_effect_tooltip = SOV_construction_speed_10_tt
+			add_to_variable = { SOV_command_economy_production_speed_buildings_factor_var = 0.1 }
+			custom_effect_tooltip = SOV_factory_output_10_tt
+			add_to_variable = { SOV_command_economy_industrial_capacity_factory_var = 0.1 }
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = SOV_penal_battalions_spawn_tt
+			add_offsite_building = { type = industrial_complex level = 20 }
+			add_offsite_building = { type = arms_factory level = 25 }
+			unlock_decision_tooltip = SOV_raise_penal_units
+			hidden_effect = {
+				set_technology = { penal_infantry = 1 popup = no }
+
+				division_template = {
+					name = "Shtrafnaya Chast"
+					division_names_group = SOV_PEN_01
+					is_locked = yes
+
+					regiments = {
+						penal_battalion = { x = 0 y = 0 }
+						penal_battalion = { x = 0 y = 1 }
+						penal_battalion = { x = 0 y = 2 }
+						penal_battalion = { x = 1 y = 0 }
+						penal_battalion = { x = 1 y = 1 }
+						penal_battalion = { x = 1 y = 2 }
+						penal_battalion = { x = 2 y = 0 }
+						penal_battalion = { x = 2 y = 1 }
+						penal_battalion = { x = 2 y = 2 }
+						penal_battalion = { x = 3 y = 0 }
+					}
+				}
+
+				SOV_spawn_penal_divisions_effect = yes
+			}
+		}
+	}
+
+	focus = {
 		id = SOV_establish_stavka
 
 		icon = GFX_sov_stalin_writing
@@ -15097,11 +15559,11 @@ focus = {
 
 		completion_reward = {
 			custom_effect_tooltip = SOV_generic_modify_red_army_tt
-			custom_effect_tooltip = SOV_red_army_winter_attrition_factor_-10_tt
-			add_to_variable = { SOV_red_army_winter_attrition_factor_var = -0.1 }
+			custom_effect_tooltip = SOV_red_army_winter_attrition_factor_-15_tt
+			add_to_variable = { SOV_red_army_winter_attrition_factor_var = -0.15 }
 
-			custom_effect_tooltip = SOV_red_army_acclimatization_cold_climate_gain_factor_10_tt
-			add_to_variable = { SOV_red_army_acclimatization_cold_climate_gain_factor_var = 0.1 }
+			custom_effect_tooltip = SOV_red_army_acclimatization_cold_climate_gain_factor_15_tt
+			add_to_variable = { SOV_red_army_acclimatization_cold_climate_gain_factor_var = 0.15 }
 		}
 	}
 	
@@ -15155,29 +15617,6 @@ focus = {
 	}
 
 	focus = {
-		id = SOV_found_state_defense_committee
-		icon = GFX_SOV_start_3_5_year_plan
-		prerequisite = { focus = SOV_war_mobilisation }
-		x = 4
-		y = 1
-
-		allow_branch = {
-			has_country_flag = SOV_great_patriotic_war_start
-		}
-		relative_position_id = SOV_war_mobilisation
-		cost = 5
-		
-		available = {
-		}
-
-		completion_reward = {
-			add_offsite_building = { type = industrial_complex level = 10 }
-			add_offsite_building = { type = arms_factory level = 15 }
-			add_ideas = sov_state_defense_committee
-		}
-	}
-
-	focus = {
 		id = SOV_technical_assistance
 		icon = GFX_SOV_usa_sov_agreement
 		prerequisite = { focus = SOV_found_state_defense_committee }
@@ -15198,7 +15637,7 @@ focus = {
 			USA = {
 				any_country = {
  					is_major = yes
- 					has_war_with = ROOT
+ 					has_war_with = USA
  				}
 			}
 		}
@@ -15210,39 +15649,6 @@ focus = {
 			add_to_variable = { SOV_command_economy_production_factory_efficiency_gain_factor_var = 0.1 }
 			custom_effect_tooltip = SOV_efficiency_cap_075_tt
 			add_to_variable = { SOV_command_economy_production_factory_max_efficiency_factor_var = 0.075 }
-		}
-	}
-
-	focus = {
-		id = SOV_american_tool_deliveries 
-		icon = GFX_SOV_tractor_factories
-		prerequisite = { focus = SOV_found_state_defense_committee }
-		x = 2
-		y = 2
-		relative_position_id = SOV_found_state_defense_committee
-		cost = 5
-
-		allow_branch = {
-			has_country_flag = SOV_great_patriotic_war_start
-		}
-
-		completion_reward = {
-			586 = {
-				add_extra_state_shared_building_slots = 6
-				add_building_construction = {
-					type = arms_factory
-					level = 6
-					instant_build = yes
-				}
-			}
-			405 = {
-				add_extra_state_shared_building_slots = 6
-				add_building_construction = {
-					type = arms_factory
-					level = 6
-					instant_build = yes
-				}
-			}
 		}
 	}
 
@@ -15270,7 +15676,7 @@ focus = {
 		available_if_capitulated = yes
 
 		completion_reward = {
-			
+			custom_effect_tooltip = SOV_lend_lease_port_mechanic_tt
 		}
 	}
 
@@ -15290,55 +15696,32 @@ focus = {
 		available = { ENG = { has_completed_focus = ENG_operation_countenance }}
 		
 		completion_reward = {
-			add_equipment_to_stockpile = {
-				type = mechanized_equipment
-				amount = 2000
-				producer = USA
+			add_equipment_to_stockpile = { type = mechanized_equipment amount = 350 producer = USA }
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 7000 producer = USA }
+			add_equipment_to_stockpile = { type = squad_equipment amount = 3500 producer = USA }
+			add_equipment_to_stockpile = { type = motorized_equipment amount = 1400 producer = USA }
+			add_equipment_to_stockpile = { type = support_equipment amount = 700 producer = USA }
+			add_equipment_to_stockpile = { type = radio_equipment amount = 700 producer = USA }
+			add_equipment_to_stockpile = { type = anti_tank_equipment amount = 700 producer = USA }
+			add_equipment_to_stockpile = { type = artillery_equipment amount = 700 producer = USA }
+			add_equipment_to_stockpile = { type = anti_air_equipment amount = 500 producer = USA }
+			add_equipment_to_stockpile = { type = train_equipment amount = 55 producer = USA }
+
+			586 = {
+				add_extra_state_shared_building_slots = 6
+				add_building_construction = {
+					type = arms_factory
+					level = 6
+					instant_build = yes
+				}
 			}
-			add_equipment_to_stockpile = {
-				type = infantry_equipment
-				amount = 20000
-				producer = USA
-			}
-			add_equipment_to_stockpile = {
-				type = squad_equipment
-				amount = 10000
-				producer = USA
-			}
-			add_equipment_to_stockpile = {
-				type = motorized_equipment
-				amount = 5000
-				producer = USA
-			}
-			add_equipment_to_stockpile = {
-				type = support_equipment
-				amount = 3000
-				producer = USA
-			}
-			add_equipment_to_stockpile = {
-				type = radio_equipment
-				amount = 3000
-				producer = ENG
-			}
-			add_equipment_to_stockpile = {
-				type = anti_tank_equipment
-				amount = 3000
-				producer = USA
-			}
-			add_equipment_to_stockpile = {
-				type = artillery_equipment
-				amount = 3000
-				producer = USA
-			}
-			add_equipment_to_stockpile = {
-				type = anti_air_equipment
-				amount = 3000
-				producer = ENG
-			}
-			add_equipment_to_stockpile = {
-				type = train_equipment
-				amount = 200
-				producer = USA
+			405 = {
+				add_extra_state_shared_building_slots = 6
+				add_building_construction = {
+					type = arms_factory
+					level = 6
+					instant_build = yes
+				}
 			}
 		}
 	}
@@ -15357,59 +15740,115 @@ focus = {
 		}
 		
 		available = {
-			controls_state = 408
+			controls_state = 214
 		}
 		
 		completion_reward = {
-			add_equipment_to_stockpile = {
-				type = mechanized_equipment
-				amount = 2000
-				producer = USA
-			}
-			add_equipment_to_stockpile = {
-				type = infantry_equipment
-				amount = 20000
-				producer = USA
-			}
-			add_equipment_to_stockpile = {
-				type = squad_equipment
-				amount = 10000
-				producer = USA
-			}
-			add_equipment_to_stockpile = {
-				type = motorized_equipment
-				amount = 5000
-				producer = USA
-			}
-			add_equipment_to_stockpile = {
-				type = support_equipment
-				amount = 3000
-				producer = USA
-			}
-			add_equipment_to_stockpile = {
-				type = radio_equipment
-				amount = 3000
-				producer = ENG
-			}
-			add_equipment_to_stockpile = {
-				type = anti_tank_equipment
-				amount = 3000
-				producer = USA
-			}
-			add_equipment_to_stockpile = {
-				type = artillery_equipment
-				amount = 3000
-				producer = USA
-			}
-			add_equipment_to_stockpile = {
-				type = anti_air_equipment
-				amount = 3000
-				producer = ENG
-			}
-			add_equipment_to_stockpile = {
-				type = train_equipment
-				amount = 200
-				producer = USA
+			if = {
+				limit = {
+					OR = {
+						214 = {
+							naval_base = 1
+						}
+						214 = {
+							naval_base = 2
+						}
+					}
+				}
+				add_equipment_to_stockpile = { type = mechanized_equipment amount = 200 producer = ENG }
+				add_equipment_to_stockpile = { type = infantry_equipment amount = 4000 producer = ENG }
+				add_equipment_to_stockpile = { type = squad_equipment amount = 2000 producer = ENG }
+				add_equipment_to_stockpile = { type = motorized_equipment amount = 800 producer = ENG }
+				add_equipment_to_stockpile = { type = support_equipment amount = 400 producer = ENG }
+				add_equipment_to_stockpile = { type = radio_equipment amount = 400 producer = ENG }
+				add_equipment_to_stockpile = { type = anti_tank_equipment amount = 400 producer = ENG }
+				add_equipment_to_stockpile = { type = artillery_equipment amount = 400 producer = ENG }
+				add_equipment_to_stockpile = { type = anti_air_equipment amount = 280 producer = ENG }
+				add_equipment_to_stockpile = { type = train_equipment amount = 30 producer = ENG }			
+			} else_if = {
+				limit = {
+					OR = {
+						214 = {
+							naval_base = 3
+						}
+						214 = {
+							naval_base = 4
+						}
+					}
+				}
+				add_equipment_to_stockpile = { type = mechanized_equipment amount = 275 producer = ENG }
+				add_equipment_to_stockpile = { type = infantry_equipment amount = 5500 producer = ENG }
+				add_equipment_to_stockpile = { type = squad_equipment amount = 2750 producer = ENG }
+				add_equipment_to_stockpile = { type = motorized_equipment amount = 1100 producer = ENG }
+				add_equipment_to_stockpile = { type = support_equipment amount = 550 producer = ENG }
+				add_equipment_to_stockpile = { type = radio_equipment amount = 550 producer = ENG }
+				add_equipment_to_stockpile = { type = anti_tank_equipment amount = 550 producer = ENG }
+				add_equipment_to_stockpile = { type = artillery_equipment amount = 550 producer = ENG }
+				add_equipment_to_stockpile = { type = anti_air_equipment amount = 400 producer = ENG }
+				add_equipment_to_stockpile = { type = train_equipment amount = 40 producer = ENG }
+			} else_if = {
+				limit = {
+					OR = {
+						214 = {
+							naval_base = 5
+						}
+						214 = {
+							naval_base = 6
+						}
+					}
+				}
+				add_equipment_to_stockpile = { type = mechanized_equipment amount = 350 producer = ENG }
+				add_equipment_to_stockpile = { type = infantry_equipment amount = 7000 producer = ENG }
+				add_equipment_to_stockpile = { type = squad_equipment amount = 3500 producer = ENG }
+				add_equipment_to_stockpile = { type = motorized_equipment amount = 1400 producer = ENG }
+				add_equipment_to_stockpile = { type = support_equipment amount = 700 producer = ENG }
+				add_equipment_to_stockpile = { type = radio_equipment amount = 700 producer = ENG }
+				add_equipment_to_stockpile = { type = anti_tank_equipment amount = 700 producer = ENG }
+				add_equipment_to_stockpile = { type = artillery_equipment amount = 700 producer = ENG }
+				add_equipment_to_stockpile = { type = anti_air_equipment amount = 500 producer = ENG }
+				add_equipment_to_stockpile = { type = train_equipment amount = 55 producer = ENG }
+			} else_if = {
+				limit = {
+					OR = {
+						214 = {
+							naval_base = 7
+						}
+						214 = {
+							naval_base = 8
+						}
+					}
+				}
+				add_equipment_to_stockpile = { type = mechanized_equipment amount = 425 producer = ENG }
+				add_equipment_to_stockpile = { type = infantry_equipment amount = 8500 producer = ENG }
+				add_equipment_to_stockpile = { type = squad_equipment amount = 4250 producer = ENG }
+				add_equipment_to_stockpile = { type = motorized_equipment amount = 1700 producer = ENG }
+				add_equipment_to_stockpile = { type = support_equipment amount = 850 producer = ENG }
+				add_equipment_to_stockpile = { type = radio_equipment amount = 850 producer = ENG }
+				add_equipment_to_stockpile = { type = anti_tank_equipment amount = 850 producer = ENG }
+				add_equipment_to_stockpile = { type = artillery_equipment amount = 850 producer = ENG }
+				add_equipment_to_stockpile = { type = anti_air_equipment amount = 600 producer = ENG }
+				add_equipment_to_stockpile = { type = train_equipment amount = 65 producer = ENG }
+			} else_if = {
+				limit = {
+					OR = {
+						214 = {
+							naval_base = 9
+						}
+						214 = {
+							naval_base = 10
+						}
+					}
+				}
+				add_equipment_to_stockpile = { type = mechanized_equipment amount = 500 producer = ENG }
+				add_equipment_to_stockpile = { type = infantry_equipment amount = 10000 producer = ENG }
+				add_equipment_to_stockpile = { type = squad_equipment amount = 5000 producer = ENG }
+				add_equipment_to_stockpile = { type = motorized_equipment amount = 2000 producer = ENG }
+				add_equipment_to_stockpile = { type = support_equipment amount = 1000 producer = ENG }
+				add_equipment_to_stockpile = { type = radio_equipment amount = 1000 producer = ENG }
+				add_equipment_to_stockpile = { type = anti_tank_equipment amount = 1000 producer = ENG }
+				add_equipment_to_stockpile = { type = artillery_equipment amount = 1000 producer = ENG }
+				add_equipment_to_stockpile = { type = anti_air_equipment amount = 700 producer = ENG }
+				add_equipment_to_stockpile = { type = train_equipment amount = 75 producer = ENG }
 			}
 		}
 	}
@@ -15428,60 +15867,115 @@ focus = {
 		}
 		
 		available = {
-			controls_state = 213
-			controls_state = 214
+			controls_state = 408
 		}
 		
 		completion_reward = {
-			add_equipment_to_stockpile = {
-				type = mechanized_equipment
-				amount = 2000
-				producer = USA
-			}
-			add_equipment_to_stockpile = {
-				type = infantry_equipment
-				amount = 20000
-				producer = USA
-			}
-			add_equipment_to_stockpile = {
-				type = squad_equipment
-				amount = 10000
-				producer = USA
-			}
-			add_equipment_to_stockpile = {
-				type = motorized_equipment
-				amount = 5000
-				producer = USA
-			}
-			add_equipment_to_stockpile = {
-				type = support_equipment
-				amount = 3000
-				producer = USA
-			}
-			add_equipment_to_stockpile = {
-				type = radio_equipment
-				amount = 3000
-				producer = ENG
-			}
-			add_equipment_to_stockpile = {
-				type = anti_tank_equipment
-				amount = 3000
-				producer = USA
-			}
-			add_equipment_to_stockpile = {
-				type = artillery_equipment
-				amount = 3000
-				producer = USA
-			}
-			add_equipment_to_stockpile = {
-				type = anti_air_equipment
-				amount = 3000
-				producer = ENG
-			}
-			add_equipment_to_stockpile = {
-				type = train_equipment
-				amount = 200
-				producer = USA
+			if = {
+				limit = {
+					OR = {
+						408 = {
+							naval_base = 1
+						}
+						408 = {
+							naval_base = 2
+						}
+					}
+				}
+				add_equipment_to_stockpile = { type = mechanized_equipment amount = 200 producer = USA }
+				add_equipment_to_stockpile = { type = infantry_equipment amount = 4000 producer = USA }
+				add_equipment_to_stockpile = { type = squad_equipment amount = 2000 producer = USA }
+				add_equipment_to_stockpile = { type = motorized_equipment amount = 800 producer = USA }
+				add_equipment_to_stockpile = { type = support_equipment amount = 400 producer = USA }
+				add_equipment_to_stockpile = { type = radio_equipment amount = 400 producer = USA }
+				add_equipment_to_stockpile = { type = anti_tank_equipment amount = 400 producer = USA }
+				add_equipment_to_stockpile = { type = artillery_equipment amount = 400 producer = USA }
+				add_equipment_to_stockpile = { type = anti_air_equipment amount = 280 producer = USA }
+				add_equipment_to_stockpile = { type = train_equipment amount = 30 producer = USA }			
+			} else_if = {
+				limit = {
+					OR = {
+						408 = {
+							naval_base = 3
+						}
+						408 = {
+							naval_base = 4
+						}
+					}
+				}
+				add_equipment_to_stockpile = { type = mechanized_equipment amount = 275 producer = USA }
+				add_equipment_to_stockpile = { type = infantry_equipment amount = 5500 producer = USA }
+				add_equipment_to_stockpile = { type = squad_equipment amount = 2750 producer = USA }
+				add_equipment_to_stockpile = { type = motorized_equipment amount = 1100 producer = USA }
+				add_equipment_to_stockpile = { type = support_equipment amount = 550 producer = USA }
+				add_equipment_to_stockpile = { type = radio_equipment amount = 550 producer = USA }
+				add_equipment_to_stockpile = { type = anti_tank_equipment amount = 550 producer = USA }
+				add_equipment_to_stockpile = { type = artillery_equipment amount = 550 producer = USA }
+				add_equipment_to_stockpile = { type = anti_air_equipment amount = 400 producer = USA }
+				add_equipment_to_stockpile = { type = train_equipment amount = 40 producer = USA }
+			} else_if = {
+				limit = {
+					OR = {
+						408 = {
+							naval_base = 5
+						}
+						408 = {
+							naval_base = 6
+						}
+					}
+				}
+				add_equipment_to_stockpile = { type = mechanized_equipment amount = 350 producer = USA }
+				add_equipment_to_stockpile = { type = infantry_equipment amount = 7000 producer = USA }
+				add_equipment_to_stockpile = { type = squad_equipment amount = 3500 producer = USA }
+				add_equipment_to_stockpile = { type = motorized_equipment amount = 1400 producer = USA }
+				add_equipment_to_stockpile = { type = support_equipment amount = 700 producer = USA }
+				add_equipment_to_stockpile = { type = radio_equipment amount = 700 producer = USA }
+				add_equipment_to_stockpile = { type = anti_tank_equipment amount = 700 producer = USA }
+				add_equipment_to_stockpile = { type = artillery_equipment amount = 700 producer = USA }
+				add_equipment_to_stockpile = { type = anti_air_equipment amount = 500 producer = USA }
+				add_equipment_to_stockpile = { type = train_equipment amount = 55 producer = USA }
+			} else_if = {
+				limit = {
+					OR = {
+						408 = {
+							naval_base = 7
+						}
+						408 = {
+							naval_base = 8
+						}
+					}
+				}
+				add_equipment_to_stockpile = { type = mechanized_equipment amount = 425 producer = USA }
+				add_equipment_to_stockpile = { type = infantry_equipment amount = 8500 producer = USA }
+				add_equipment_to_stockpile = { type = squad_equipment amount = 4250 producer = USA }
+				add_equipment_to_stockpile = { type = motorized_equipment amount = 1700 producer = USA }
+				add_equipment_to_stockpile = { type = support_equipment amount = 850 producer = USA }
+				add_equipment_to_stockpile = { type = radio_equipment amount = 850 producer = USA }
+				add_equipment_to_stockpile = { type = anti_tank_equipment amount = 850 producer = USA }
+				add_equipment_to_stockpile = { type = artillery_equipment amount = 850 producer = USA }
+				add_equipment_to_stockpile = { type = anti_air_equipment amount = 600 producer = USA }
+				add_equipment_to_stockpile = { type = train_equipment amount = 65 producer = USA }
+			} else_if = {
+				limit = {
+					OR = {
+						408 = {
+							naval_base = 9
+						}
+						408 = {
+							naval_base = 10
+						}
+					}
+				}
+				add_equipment_to_stockpile = { type = mechanized_equipment amount = 500 producer = USA }
+				add_equipment_to_stockpile = { type = infantry_equipment amount = 10000 producer = USA }
+				add_equipment_to_stockpile = { type = squad_equipment amount = 5000 producer = USA }
+				add_equipment_to_stockpile = { type = motorized_equipment amount = 2000 producer = USA }
+				add_equipment_to_stockpile = { type = support_equipment amount = 1000 producer = USA }
+				add_equipment_to_stockpile = { type = radio_equipment amount = 1000 producer = USA }
+				add_equipment_to_stockpile = { type = anti_tank_equipment amount = 1000 producer = USA }
+				add_equipment_to_stockpile = { type = artillery_equipment amount = 1000 producer = USA }
+				add_equipment_to_stockpile = { type = anti_air_equipment amount = 700 producer = USA }
+				add_equipment_to_stockpile = { type = train_equipment amount = 75 producer = USA }
 			}
 		}
 	}
@@ -15559,16 +16053,7 @@ focus = {
 				NOT = { controls_state = 246 }
 				NOT = { controls_state = 247 }
 				NOT = { controls_state = 205 }
-				if = { 
-					limit = { has_global_flag = meta_game_flag }
-					surrender_progress > 0.29 
-				} else_if = {
-					limit = { KSR = { exists = yes } }
-					surrender_progress > 0.31
-				} else = {
-					# Default TFB
-					surrender_progress > 0.3
-				}
+				surrender_progress > 0.3
 			}
 			controls_state = 219
 		}
@@ -15733,16 +16218,7 @@ focus = {
 				NOT = { controls_state = 234 }
 				NOT = { controls_state = 228 }
 				NOT = { controls_state = 260 }
-				if = { 
-					limit = { has_global_flag = meta_game_flag }
-					surrender_progress > 0.39 
-					} else_if = {
-						limit = { KSR = { exists = yes } }
-						surrender_progress > 0.41
-					} else = {
-					# Default TFB
-					surrender_progress > 0.4
-				}
+				surrender_progress > 0.4
 			}
 			controls_state = 217
 		}
@@ -15933,16 +16409,7 @@ focus = {
 				NOT = { controls_state = 208 }
 				NOT = { controls_state = 209 }
 				NOT = { controls_state = 263 }
-				if = { 
-					limit = { has_global_flag = meta_game_flag }
-					surrender_progress > 0.19 
-				} else_if = {
-					limit = { KSR = { exists = yes } }
-					surrender_progress > 0.21
-				} else = {
-					# Default TFB
-					surrender_progress > 0.2
-				}
+				surrender_progress > 0.2
 			}
 			controls_state = 195
 		}
@@ -16102,65 +16569,6 @@ focus = {
 			custom_effect_tooltip = SOV_defend_leningrad_tt
 		}
 	}
-
-	focus = {
-		id = SOV_the_road_of_life
-		icon = GFX_focus_SOV_the_road_of_life
-		prerequisite = { focus = SOV_order_270 }
-		x = 1
-		y = 1
-		relative_position_id = SOV_order_270
-		cost = 5
-
-		available = {
-			OR = {
-				195 = { #LENINGRAD
-					is_controlled_by = ROOT
-					any_neighbor_state = {
-						is_owned_by = ROOT
-						NOT = { is_fully_controlled_by = ROOT }
-					}
-				}
-				219 = { #MOSCOW
-					is_controlled_by = ROOT
-					any_neighbor_state = {
-						is_owned_by = ROOT
-						NOT = { is_fully_controlled_by = ROOT }
-					}
-				}
-				217 = { #STALINGRAD
-					is_controlled_by = ROOT
-					any_neighbor_state = {
-						is_owned_by = ROOT
-						NOT = { is_fully_controlled_by = ROOT }
-					}
-				}
-				137 = { #SEVASTOPOL
-					is_controlled_by = ROOT
-					any_neighbor_state = {
-						is_owned_by = ROOT
-						NOT = { is_fully_controlled_by = ROOT }
-					}
-				}
-				202 = { #Kiev
-					is_controlled_by = ROOT
-					any_neighbor_state = {
-						is_owned_by = ROOT
-						NOT = { is_fully_controlled_by = ROOT }
-					}
-				}
-			}
-		}
-		
-		search_filters = {}
-
-		completion_reward = {
-			add_timed_idea = {
-				idea = SOV_the_road_of_life_ns
-				days = 730
-			}
-		}
-	}
 	
 	focus = {
 		id = SOV_order_270
@@ -16181,7 +16589,7 @@ focus = {
 		}
 
 		completion_reward = {
-			add_timed_idea = { idea = SOV_order_270_idea days = 100 }
+			add_timed_idea = { idea = SOV_order_270_idea days = 200 }
 			custom_effect_tooltip = unlock_propaganda_campaign_tt
 			unlock_decision_tooltip = SOV_propaganda_glory_to_partisans
 			unlock_decision_tooltip = SOV_propaganda_death_to_invaders
@@ -16260,8 +16668,7 @@ focus = {
 	focus = {
 		id = SOV_reorganize_red_army
 		icon = GFX_SOV_rework68
-		prerequisite = { focus = SOV_order_270 }
-		prerequisite = { focus = SOV_establish_stavka }
+		prerequisite = { focus = SOV_order_270 focus = SOV_establish_stavka }
 		x = 4
 		y = 1
 		relative_position_id = SOV_order_270
@@ -16272,21 +16679,15 @@ focus = {
 		}
 		
 		available = {
-			OR = {
-				has_completed_focus = SOV_army_inf_06
-				has_completed_focus = SOV_army_kulik_07
-				has_completed_focus = SOV_army_deepbattle_02
-				has_completed_focus = SOV_army_mech_07
-				has_completed_focus = SOV_army_tank_07
-			}
+			NOT = { has_idea = SOV_order_270_idea }
 		}
 
 		completion_reward = {
 			custom_effect_tooltip = generic_skip_one_line_tt
 			custom_effect_tooltip = SOV_generic_modify_red_army_tt
 
-			custom_effect_tooltip = SOV_red_army_army_set_org_factor_0_tt
-			set_variable = { SOV_red_army_army_org_factor_var = 0 }
+			custom_effect_tooltip = SOV_red_army_army_org_factor_10_tt
+			add_to_variable = { SOV_red_army_army_org_factor_var = 10 }
 			
 			custom_effect_tooltip = SOV_red_army_experience_gain_army_factor_10_tt
 			add_to_variable = { SOV_red_army_experience_gain_army_factor_var = 0.1 }
@@ -16483,10 +16884,10 @@ focus = {
 		completion_reward = {
 			custom_effect_tooltip = SOV_generic_modify_red_army_tt
 			
-			custom_effect_tooltip = SOV_red_army_set_armor_attack_factor_0_tt
-			set_variable = { SOV_red_army_armor_attack_factor_var = 0 }
-			custom_effect_tooltip = SOV_red_army_set_armor_defence_0_tt
-			set_variable = { SOV_red_army_armor_defence_var = 0 }
+			custom_effect_tooltip = SOV_red_army_armor_attack_factor_10_tt
+			add_to_variable = { SOV_red_army_armor_attack_factor_var = 0.1 }
+			custom_effect_tooltip = SOV_red_army_armor_defence_10_tt
+			add_to_variable = { SOV_red_army_armor_defence_var = 0.1 }
 		}
 	}
 	
@@ -16730,92 +17131,23 @@ focus = {
 	}
 
 	focus = {
-		id = SOV_coordinate_industry
-		icon = GFX_SOV_increase_production
-		prerequisite = { focus = SOV_found_state_defense_committee }
-		x = 5
+		id = SOV_fix_airforce
+		icon = GFX_
+		prerequisite = { focus = SOV_order_270 }
+		x = 1
 		y = 1
-		relative_position_id = SOV_found_state_defense_committee
-		cost = 3
+		relative_position_id = SOV_order_270
+		cost = 1
 
 		allow_branch = {
 			has_country_flag = SOV_great_patriotic_war_start
 		}
 		
 		available = {
-			surrender_progress > 0.25
-			casualties > 1000000
 		}
 
 		completion_reward = {
-			add_timed_idea = { idea = SOV_coordinate_industry_idea days = 270 }
-			add_offsite_building = { type = industrial_complex level = 20 }
-			add_offsite_building = { type = arms_factory level = 25 }
-		}
-	}
-	
-	focus = {
-		id = SOV_focus_forced_labour
-		icon = GFX_SOV_great_archipelago
-		prerequisite = { focus = SOV_coordinate_industry }
-		x = 0
-		y = 1
-		relative_position_id = SOV_coordinate_industry
-		cost = 3
-		ai_will_do = {
-			factor = 5
-		}
-
-		allow_branch = {
-			has_country_flag = SOV_great_patriotic_war_start
-		}
-
-		available_if_capitulated = yes
-		
-		available = {
-			surrender_progress > 0.3
-		}
-
-		completion_reward = {
-			custom_effect_tooltip = SOV_generic_modify_command_economy_tt
-			
-			custom_effect_tooltip = SOV_weekly_stability_-01_tt
-			add_to_variable = { SOV_command_economy_stability_gain_factor_var = -0.001 }
-			custom_effect_tooltip = SOV_construction_speed_10_tt
-			add_to_variable = { SOV_command_economy_production_speed_buildings_factor_var = 0.1 }
-			custom_effect_tooltip = SOV_factory_output_10_tt
-			add_to_variable = { SOV_command_economy_industrial_capacity_factory_var = 0.1 }
-
-			custom_effect_tooltip = generic_skip_one_line_tt
-
-			custom_effect_tooltip = SOV_penal_battalions_spawn_tt
-			add_offsite_building = { type = industrial_complex level = 20 }
-			add_offsite_building = { type = arms_factory level = 25 }
-			unlock_decision_tooltip = SOV_raise_penal_units
-			hidden_effect = {
-				set_technology = { penal_infantry = 1 popup = no }
-
-				division_template = {
-					name = "Shtrafnaya Chast"
-					division_names_group = SOV_PEN_01
-					is_locked = yes
-
-					regiments = {
-						penal_battalion = { x = 0 y = 0 }
-						penal_battalion = { x = 0 y = 1 }
-						penal_battalion = { x = 0 y = 2 }
-						penal_battalion = { x = 1 y = 0 }
-						penal_battalion = { x = 1 y = 1 }
-						penal_battalion = { x = 1 y = 2 }
-						penal_battalion = { x = 2 y = 0 }
-						penal_battalion = { x = 2 y = 1 }
-						penal_battalion = { x = 2 y = 2 }
-						penal_battalion = { x = 3 y = 0 }
-					}
-				}
-
-				SOV_spawn_penal_divisions_effect = yes
-			}
+			add_political_power = 100
 		}
 	}
 }

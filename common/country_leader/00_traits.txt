@@ -6544,14 +6544,14 @@ leader_traits = {
 		random = no
 		war_support_factor = 0.05
 		political_power_factor = 0.05
-		production_speed_buildings_factor = 0.05
+		production_speed_buildings_factor = 0.075
 	}
 
 	stalin_father_of_nations22 = {
 		random = no
 		war_support_factor = 0.05
 		political_power_factor = 0.05
-		army_strength_factor = 0.02
+		army_strength_factor = 0.04
 	}
 
 	stalin_father_of_nations31 = {
@@ -6559,7 +6559,7 @@ leader_traits = {
 		stability_factor = -0.1
 		war_support_factor = 0.25
 		political_power_factor = 0.1
-		production_speed_buildings_factor = 0.05
+		production_speed_buildings_factor = 0.075
 	}
 
 	stalin_father_of_nations32 = {
@@ -6567,41 +6567,41 @@ leader_traits = {
 		stability_factor = -0.1
 		war_support_factor = 0.25
 		political_power_factor = 0.1
-		army_strength_factor = 0.02
+		army_strength_factor = 0.04
 	}
 
 	stalin_father_of_nations211 = {
 		random = no
 		war_support_factor = 0.05
 		political_power_factor = 0.05
-		production_speed_buildings_factor = 0.05
-		local_resources_factor = 0.05
+		production_speed_buildings_factor = 0.075
+		local_resources_factor = 0.15
 	}
 
 	stalin_father_of_nations212 = {
 		random = no
 		war_support_factor = 0.05
 		political_power_factor = 0.05
-		production_speed_buildings_factor = 0.05
+		production_speed_buildings_factor = 0.075
 		local_resources_factor = -0.1
-		industrial_capacity_factory = 0.05
+		industrial_capacity_factory = 0.1
 	}
 
 	stalin_father_of_nations221 = {
 		random = no
 		war_support_factor = 0.05
 		political_power_factor = 0.05
-		army_strength_factor = 0.02
-		local_resources_factor = 0.05
+		army_strength_factor = 0.04
+		local_resources_factor = 0.15
 	}
 
 	stalin_father_of_nations222 = {
 		random = no
 		war_support_factor = 0.05
 		political_power_factor = 0.05
-		army_strength_factor = 0.02
+		army_strength_factor = 0.04
 		local_resources_factor = -0.1
-		industrial_capacity_factory = 0.05
+		industrial_capacity_factory = 0.1
 	}
 
 	stalin_father_of_nations311 = {
@@ -6609,34 +6609,34 @@ leader_traits = {
 		stability_factor = -0.1
 		war_support_factor = 0.25
 		political_power_factor = 0.1
-		production_speed_buildings_factor = 0.05
-		local_resources_factor = 0.05
+		production_speed_buildings_factor = 0.075
+		local_resources_factor = 0.15
 	}
 	stalin_father_of_nations312 = {
 		random = no
 		stability_factor = -0.1
 		war_support_factor = 0.25
 		political_power_factor = 0.1
-		production_speed_buildings_factor = 0.05
+		production_speed_buildings_factor = 0.075
 		local_resources_factor = -0.1
-		industrial_capacity_factory = 0.05
+		industrial_capacity_factory = 0.1
 	}
 	stalin_father_of_nations321 = {
 		random = no
 		stability_factor = -0.1
 		war_support_factor = 0.25
 		political_power_factor = 0.1
-		army_strength_factor = 0.02
-		local_resources_factor = 0.05
+		army_strength_factor = 0.04
+		local_resources_factor = 0.15
 	}
 	stalin_father_of_nations322 = {
 		random = no
 		stability_factor = -0.1
 		war_support_factor = 0.25
 		political_power_factor = 0.1
-		army_strength_factor = 0.02
+		army_strength_factor = 0.04
 		local_resources_factor = -0.1
-		industrial_capacity_factory = 0.05
+		industrial_capacity_factory = 0.1
 	}
 
 	stalin_heart_of_steel_opposition = {
@@ -7116,7 +7116,7 @@ leader_traits = {
 	head_directorate_of_new_buildings = {
 		random = no
 		sprite = 13
-		production_speed_buildings_factor = 0.05
+		production_speed_buildings_factor = 0.075
 		industrial_capacity_factory = 0.05
 		industrial_capacity_dockyard = 0.05
 	}
@@ -7125,10 +7125,10 @@ leader_traits = {
 	soviet_economist = {
 		random = no
 		sprite = 13
-		consumer_goods_factor = -0.05
+		consumer_goods_factor = -0.1
 		war_support_factor = 0.05
-		production_speed_synthetic_refinery_factor = 0.15
-		production_speed_synthetic_rubber_refinery_factor = 0.15
+		production_speed_synthetic_refinery_factor = 0.2
+		production_speed_synthetic_rubber_refinery_factor = 0.2
 	}
 
 	#Radek
@@ -7155,9 +7155,9 @@ leader_traits = {
 	left_trade_unionist = {
 		random = no
 		sprite = 13
-		political_power_factor = -0.05
-		drift_defence_factor = 0.1
-		research_speed_factor = 0.05
+		political_power_factor = -0.1
+		drift_defence_factor = 0.2
+		research_speed_factor = 0.1
 	}
 
 	#Trotsky

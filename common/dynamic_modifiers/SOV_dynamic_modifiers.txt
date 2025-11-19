@@ -125,7 +125,7 @@ SOV_red_army_dynamic_modifier = {
 # STATE DEVELOPMENT MODIFIERS
 SOV_regional_development_stage_1 = {
 	enable = { always = yes }
-	icon = GFX_modifiers_SOV_civilian_labor_in_defense
+	icon = GFX_modifiers_RAJ_famine_state
 
 	production_speed_buildings_factor = -0.1
 	state_production_speed_infrastructure_factor = -0.15
@@ -143,13 +143,13 @@ SOV_regional_development_stage_2 = {
 }
 SOV_regional_development_stage_3 = {
 	enable = { always = yes }
-	icon = GFX_modifiers_SOV_civilian_labor_in_defense
+	icon = GFX_modifiers_generic_military_plans
 
 	state_production_speed_infrastructure_factor = -0.05
 }
 SOV_regional_development_stage_4 = {
 	enable = { always = yes }
-	icon = GFX_modifiers_SOV_civilian_labor_in_defense
+	icon = GFX_modifiers_ETH_state_development
 
 	production_speed_buildings_factor = 0.05
 	state_production_speed_infrastructure_factor = 0.05
@@ -158,18 +158,10 @@ SOV_regional_development_stage_4 = {
 }
 SOV_regional_development_stage_5 = {
 	enable = { always = yes }
-	icon = GFX_modifiers_SOV_civilian_labor_in_defense
+	icon = GFX_modifiers_SOV_defend_moscow
 
 	production_speed_buildings_factor = 0.10
 	state_production_speed_infrastructure_factor = 0.1
 	global_building_slots = 3
 	local_resources_factor = 0.15
-}
-
-SOV_capitals_of_union = {
-	enable = { always = yes }
-	icon = GFX_modifiers_SOV_civilian_labor_in_defense
-
-	production_speed_buildings_factor = 0.05
-	local_resources_factor = 0.05
 }
